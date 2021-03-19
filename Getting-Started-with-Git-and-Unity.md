@@ -15,4 +15,6 @@ To begin developing Celeritas you must follow these steps:
 
 7) You can now launch Celeritas from Unity Hub.
 
+---
+
 From here if you need to change the projects assets make sure you checkout the [[Project Conventions|Project Conventions]]
