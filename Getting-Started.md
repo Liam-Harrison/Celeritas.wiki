@@ -1,3 +1,4 @@
+## Git and Unity Setup
 To begin developing Celeritas you must follow these steps:
 
 1) Download [GitHub Desktop](https://desktop.github.com/)
