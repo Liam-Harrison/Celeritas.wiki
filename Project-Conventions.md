@@ -39,7 +39,7 @@ This section contains conventions on naming certain types of files.
 - Materials, Animations, Models and Textures are [PascalCase](https://techterms.com/definition/pascalcase) with an underscore separating each word, i.e.
 `Nebula_Skybox.mat`, `Nebula_Up.png`
 
-- Scripts use normal [PascalCase](https://techterms.com/definition/pascalcase); when a script is a component it must have a class with the filename, i.e. `ShipController.cs`, `AIController.cs`
+- Scripts use normal [PascalCase](https://techterms.com/definition/pascalcase); the script filename should match the class inside, i.e. `ShipController.cs`, `AIController.cs`
 
 - Game Data Files are created from the context menu (i.e. `right click > create / game / ship`) and use [PascalCase](https://techterms.com/definition/pascalcase) with underscores separating each word - they should be named similar to how they are organized under their data folders, i.e. `Weapon_Kinetic_Small_Missile.asset`, `Hull_Small.asset`, `Module_Economy_Scrap.asset`
 
