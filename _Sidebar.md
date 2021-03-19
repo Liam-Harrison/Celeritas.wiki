@@ -1,5 +1,5 @@
 Getting Started
 * [[Celeritas|Home]]
-* [[Git and Unity Setup|Home]]
-* [[Celeritas|Home]]
-* [[Celeritas|Home]]
+* [[Git and Unity Setup|Getting Started with Git and Unity]]
+* [[Project Conventions|Project Conventions]]
+* [[Programming Conventions|Programming Conventions]]
