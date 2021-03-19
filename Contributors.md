@@ -1,4 +1,4 @@
-Celeritas was Developed by Group 8 for the Swinburne University of Technologies`GAM30002` course.
+Celeritas was Developed by Group 8 for the Swinburne University of Technologies `GAM30002` course.
 
 ```
 Please add yourselves here!
