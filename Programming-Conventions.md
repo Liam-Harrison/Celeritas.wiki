@@ -1,7 +1,10 @@
 ## Contents
 * [Code Style](#code-style)
 * [Code Design](#code-design)
+* [Components and Fields](#components-and-fields)
 * [Common Unity Traps](#common-unity-traps)
+
+---
 
 ### Code Style
 
@@ -57,7 +60,7 @@ public class ShipController
     // bunch of stuff
 
     private float duration;
-    private IEnumerator FadeEffect() // XML is NOT needed for private methods, so you can bundle stuff nicely (see item 7).
+    private IEnumerator FadeEffect() // XML is NOT needed for private methods, so you can bundle stuff (see item 7).
     {
         duration += 1;
         yield return null;
@@ -85,6 +88,8 @@ if (!value)            { } // No
 
 8. Use tabs for indenting and `CRLF` for line endings. Just ensure you have Adaptive Formatting enabled and you won't need to worry about it (`Options / Text Editor / Advanced / Use Adaptive Formatting`). However be aware that Unity boilerplate code (the default `Start` and `Awake` methods) will always use spaces. In the bottom right of Visual Studio you can click on the `MIXED`/`Spaces` option and change it to `Tabs` and the entire file will be fixed.
 
+---
+
 ### Code Design
 1. Keep cohesion high; a script should contain exactly what it needs to, it should not have various random functions or classes within it.
 
@@ -96,11 +101,29 @@ if (!value)            { } // No
 
 5. Don't let a script get too long; most scripts should not contain more than 500 lines of code. Consider refactoring if a script gets too large.
 
+---
+
+### Components and Fields
+
+1. Where possible, use Odin attributes instead of normal Unity attributes with the namespace `Sirenix.OdinInspector`. Learn about Odin's attributes in `Tools / Odin Inspector / Attribute Overview`. Odin is far more flexible and with some practice you will be way more productive.
+
+2. Expose private fields with `[SerializeField]`. Do not use public fields, if other classes need access use a property to wrap it, i.e.
+```csharp
+public class ShipController
+{
+    [SerializeField, PropertyRange(0, 1)] private float speed; // "PropertyRange" is Odin's version of "Range"
+    public float Value { get => speed; }
+}
+```
+
+---
+
 ### Common Unity Traps
 1. In Unity a `MonoBehaviour` can be null while code inside the script is running, seriously, i.e. `if (this == null)` will be true if the object is scheduled to be destroyed at the end of the frame. In no other situation in C# is it possible for `this` to be null in its own code.
 
+2. As mentioned in item 8 of [Code Style](#code-style), Unity boiler-plate code for scripts includes spaces instead of tabs, change it when you edit new scripts to tabs with the method described in item 8.
 
-### Components and Fields
+3. GameObjects will not be initialized in time if they are instantiated, ensure you are using `Awake` for initialization.
 
 ---
 
