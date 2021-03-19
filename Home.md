@@ -3,4 +3,4 @@ Checkout [[Getting Started with Git and Unity|Getting Started with Git and Unity
 
 If you need to contribute to the game files or assets you also need to check out the [[Unity Project Conventions|Project Conventions]]. This will give you important information for the file and folder structure.
 
-Finally if you are a programmer you need to read the [[Programming Conventions|Programming Conventions]].
+Finally if you are a programmer you need to read the [[Programming Conventions|Programming Conventions]] and [[Git Conventions|Git Conventions]].
