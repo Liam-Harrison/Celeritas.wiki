@@ -1,7 +1,7 @@
 ## Contents
 * [Code Style](#code-style)
 * [Code Design](#code-design)
-* [Components and Fields](#components-and-fields)
+* [Common Unity Traps](#common-unity-traps)
 
 ### Code Style
 
@@ -20,7 +20,7 @@ public void ShipController
 
 3. Classes, structs, enums, enum values, methods and properties use [PascalCase](https://techterms.com/definition/pascalcase), i.e. 
 ```csharp
-// Everything here should have XML comments, as described above in item 6 .
+// Everything here should have XML comments, as described below in item 7.
 
 public struct State { } // It is okay to use brackets on a single line if they have no content
 
@@ -48,7 +48,33 @@ private static readonly int PLAYER_MASK = LayerMask.GetMask("Player"); // For dy
 private float health;
 ```
 
-6. All classes, public methods and public properties should have `XML` comments (prefixed with `///`). Document and explain code which other classes can interact with. You can create these very quickly in Visual Studio by typing `///` just above a function, Intellisense will auto-fill the template for you.
+6. Declare variables near where they are used, not at the top of the class, i.e.
+```csharp
+public class ShipController
+{
+    // start of the class
+
+    // bunch of stuff
+
+    private float duration;
+    private IEnumerator FadeEffect() // XML is NOT needed for private methods, so you can bundle stuff nicely (see item 7).
+    {
+        duration += 1;
+        yield return null;
+    }
+}
+```
+
+7. Use full expressions in conditions, i.e.
+```csharp
+if (something == null) { } // Yes
+if (!something)        { } // No
+
+if (value == false)    { } // Yes
+if (!value)            { } // No
+```
+
+7. All classes, public methods and public properties should have `XML` comments (prefixed with `///`). Document and explain code which other classes can interact with. You can create these very quickly in Visual Studio by typing `///` just above a function, Intellisense will auto-fill the template for you.
 ```csharp
 /// <summary>
 /// This is an example description.                       <- (normal sentence)
@@ -57,14 +83,22 @@ private float health;
 /// <returns>true if succeeded, otherwise false</returns> <- (all lowercase, no fullstop)
 ```
 
-7. Use spaces for indenting and `CRLF` for line endings, I would prefer tabs but these are Unity's defaults and Git will not match up otherwise. Just make sure you have Adaptive Formatting enabled and you won't need to worry about it (`Options / Text Editor / Advanced / Use Adaptive Formatting`).
+8. Use tabs for indenting and `CRLF` for line endings. Just ensure you have Adaptive Formatting enabled and you won't need to worry about it (`Options / Text Editor / Advanced / Use Adaptive Formatting`). However be aware that Unity boilerplate code (the default `Start` and `Awake` methods) will always use spaces. In the bottom right of Visual Studio you can click on the `MIXED`/`Spaces` option and change it to `Tabs` and the entire file will be fixed.
 
 ### Code Design
 1. Keep cohesion high; a script should contain exactly what it needs to, it should not have various random functions or classes within it.
+
 2. Don't indent too much; if you have more than 6 or 7 tabs you need to un-nest your code with sensible functions.
+
 3. Prefer hard-types over strings; use an enum, numeric type or custom class (whatever is more appropriate).
+
 4. Most strings should be constants; if you have strings in your scripts use constants to limit the possibility of mistakes.
+
 5. Don't let a script get too long; most scripts should not contain more than 500 lines of code. Consider refactoring if a script gets too large.
+
+### Common Unity Traps
+1. In Unity a `MonoBehaviour` can be null while code inside the script is running, seriously, i.e. `if (this == null)` will be true if the object is scheduled to be destroyed at the end of the frame. In no other situation in C# is it possible for `this` to be null in its own code.
+
 
 ### Components and Fields
 
