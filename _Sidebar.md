@@ -1,3 +1,2 @@
 Getting Started
-
-[[Celeritas|Home]]
+* [[Celeritas|Home]]
