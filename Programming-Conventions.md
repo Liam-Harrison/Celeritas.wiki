@@ -10,7 +10,7 @@
 
 1. File names use [PascalCase](https://techterms.com/definition/pascalcase), i.e. `ShipController.cs `
 
-2. Brackets should always open on a newline, unless they are empty or apart of an accessor (see item 3), i.e.
+2. Brackets should always open on a new line, unless they are empty or part of an accessor (see item 3), i.e.
 ```csharp
 public void ShipController 
 {
@@ -23,7 +23,7 @@ public void ShipController
 
 3. Classes, structs, enums, enum values, methods and properties use [PascalCase](https://techterms.com/definition/pascalcase), i.e. 
 ```csharp
-// Everything here should have XML comments, as described below in item 7.
+// Everything here should have XML comments, as described below in item 8.
 
 public struct State { } // It is okay to use brackets on a single line if they have no content
 
@@ -77,16 +77,16 @@ if (value == false)    { } // Yes
 if (!value)            { } // No
 ```
 
-7. All classes, public methods and public properties should have `XML` comments (prefixed with `///`). Document and explain code which other classes can interact with. You can create these very quickly in Visual Studio by typing `///` just above a function, Intellisense will auto-fill the template for you.
+8. All classes, public methods and public properties should have `XML` comments (prefixed with `///`). Document and explain code which other classes can interact with. You can create these very quickly in Visual Studio by typing `///` just above a function, Intellisense will auto-fill the template for you.
 ```csharp
 /// <summary>
 /// This is an example description.                       <- (normal sentence)
 /// </summary>
-/// <param name="value">the new value to set</param>      <- (all lowercase, no fullstop)
-/// <returns>true if succeeded, otherwise false</returns> <- (all lowercase, no fullstop)
+/// <param name="value">the new value to set</param>      <- (all lowercase, no full stop)
+/// <returns>true if succeeded, otherwise false</returns> <- (all lowercase, no full stop)
 ```
 
-8. Use tabs for indenting and `CRLF` for line endings. Just ensure you have Adaptive Formatting enabled and you won't need to worry about it (`Options / Text Editor / Advanced / Use Adaptive Formatting`). However be aware that Unity boilerplate code (the default `Start` and `Awake` methods) will always use spaces. In the bottom right of Visual Studio you can click on the `MIXED`/`Spaces` option and change it to `Tabs` and the entire file will be fixed.
+9. Use tabs for indenting and `CRLF` for line endings. Just ensure you have Adaptive Formatting enabled and you won't need to worry about it (`Options / Text Editor / Advanced / Use Adaptive Formatting`). However be aware that Unity boilerplate code (the default `Start` and `Awake` methods) will always use spaces. In the bottom right of Visual Studio you can click on the `MIXED`/`Spaces` option and change it to `Tabs` and the entire file will be fixed.
 
 ---
 
@@ -123,7 +123,7 @@ public class ShipController
 
 2. As mentioned in item 8 of [Code Style](#code-style), Unity boiler-plate code for scripts includes spaces instead of tabs, change it when you edit new scripts to tabs with the method described in item 8.
 
-3. GameObjects will not be initialized in time if they are instantiated, ensure you are using `Awake` for initialization.
+3. GameObjects will not be initialised in time if they are instantiated, ensure you are using `Awake` for initialisation.
 
 ---
 
