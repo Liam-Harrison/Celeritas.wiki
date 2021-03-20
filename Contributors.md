@@ -10,4 +10,6 @@ Producer, Mechanics Designer: Liam Moore
 Lead Programmer: Liam Harrison
 
 Programmer, Artist: Sarah van den Bovenkamp
+
+Programmer, Minon: T Russell
 ```
