@@ -19,7 +19,7 @@
 
     or
 
-    - In GitHub Desktop select the branch you want to create a Pull Request. Then either use the option `Branch / Create pull request` or press `Ctrl + R`. This will open the GitHub Website with the branch information for the Pull Request filled out.
+    - In GitHub Desktop select the branch you want to create a Pull Request from. Then either use the option `Branch / Create pull request` or press `Ctrl + R`. This will open the GitHub Website with the branch information for the Pull Request filled out.
 
 2. Writing a good Pull Request
      - Your PR (Pull Request) needs a good description of its changes so anyone at a glance can understand how your PR changes the games assets or behaviour.
