@@ -11,7 +11,7 @@ To begin developing Celeritas you must follow these steps:
 
 5) Go to `Projects` on the left toolbar and click `Locate`, then select the project folder GitHub Desktop downloaded ([Helpful Image](https://imgur.com/a/pGzCot3))
 
-6) In Unity Hub goto `Projects` and you will see Celeritas listed, when you click on it you will get an option to download the version you require at the bottom of your screen. Click `Install` and Unity Hub will download it automatically.
+6) In Unity Hub go to `Projects` and you will see Celeritas listed, when you click on it you will get an option to download the version you require at the bottom of your screen. Click `Install` and Unity Hub will download it automatically.
 
 7) You can now launch Celeritas from Unity Hub.
 
