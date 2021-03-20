@@ -34,3 +34,5 @@
      - The branch being merged cannot break or cause backwards progress to the `main` branch, the `main` branch should always be a functioning version of the game and no changes should be merged in which make the game unplayable.
 
      - The branch being merged should have no errors or warnings, including Unity warnings such as uninitialized variables. Make the If a warning should be actually ignored highlight the code with the carrot and open the Quick Actions panel with `Ctrl + .` or `right click / Quick Actions`. Then select `Suppress or Configure Issues / Suppress [Warning Code] / In Source` to hide that warning for a section of the file.
+
+4. Once a Pull Request is complete the branch will be automatically deleted from the remote server, make sure to delete your old branches on your local computer with the option `Branch / Delete...` or `Ctrl + Shift + D`
