@@ -82,8 +82,8 @@ if (!value)            { } // No
 /// <summary>
 /// This is an example description.                       <- (normal sentence)
 /// </summary>
-/// <param name="value">the new value to set</param>      <- (all lowercase, no full stop)
-/// <returns>true if succeeded, otherwise false</returns> <- (all lowercase, no full stop)
+/// <param name="value">The new value to set.</param>
+/// <returns>True if succeeded, otherwise false.</returns>
 ```
 
 9. Use tabs for indenting and `CRLF` for line endings. Just ensure you have Adaptive Formatting enabled and you won't need to worry about it (`Options / Text Editor / Advanced / Use Adaptive Formatting`). However be aware that Unity boilerplate code (the default `Start` and `Awake` methods) will always use spaces. In the bottom right of Visual Studio you can click on the `MIXED`/`Spaces` option and change it to `Tabs` and the entire file will be fixed.
