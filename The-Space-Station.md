@@ -23,9 +23,13 @@ Examples of a station module (How many do we want? 12? [4 per station tier])
 Description: This module produces a large number of weak vessels that can either defend the station in combat or attempt to collect asteroids during combat.
 
 Military footing: A small number of ships spawn at the start of each wave, they patrol around the station and attack enemies that approach them, attack them, or attack the station.
+
 Economic footing: A small number of ships spawn at the start of each wave and attempt to harvest rare metal from the nearest asteroids to the station. Tend to die if not well protected.
+
 Upgrade Bonus: Increase the number and power of ships spawned
+
 Potential Implementation Issues: High potential to render the player redundant if tuned to be too powerful. May require art, but can easily use recoloured versions of basic player hulls.
+
 ### Defence Matrix
 Description: This module can project a shield around the station that reduces damage taken by you and other allied ships in range by a small amount. Alternatively, the shields can be reconfigured to contain escaping asteroid debris that would typically escape into space during the refining process, increasing your rare metals yield.
 
