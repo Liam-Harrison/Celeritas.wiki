@@ -111,7 +111,8 @@ if (!value)            { } // No
 ```csharp
 public class ShipController
 {
-    [SerializeField, PropertyRange(0, 1)] private float speed; // "PropertyRange" is Odin's version of "Range"
+    [SerializeField, PropertyRange(0, 1)]
+    private float speed; // "PropertyRange" is Odin's version of "Range"
     public float Value { get => speed; }
 }
 ```
