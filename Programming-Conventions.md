@@ -113,7 +113,8 @@ public class ShipController
 {
     [SerializeField, PropertyRange(0, 1)]
     private float speed; // "PropertyRange" is Odin's version of "Range"
-    public float Value { get => speed; }
+
+    public float Speed { get => speed; }
 }
 ```
 
