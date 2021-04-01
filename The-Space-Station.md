@@ -20,37 +20,45 @@ Station modules tend to have two modes, an ‘military’ footing and a ‘econo
 Examples of a station module (How many do we want? 12? [4 per station tier])
 
 ### Auto-fleet fabricator
-Description: This module produces a large number of weak vessels that can either defend the station in combat or attempt to collect asteroids during combat.
+**Description:** This module produces a large number of weak vessels that can either defend the station in combat or attempt to collect asteroids during combat.
 
-Military footing: A small number of ships spawn at the start of each wave, they patrol around the station and attack enemies that approach them, attack them, or attack the station.
+**Military footing:** A small number of ships spawn at the start of each wave, they patrol around the station and attack enemies that approach them, attack them, or attack the station.
 
-Economic footing: A small number of ships spawn at the start of each wave and attempt to harvest rare metal from the nearest asteroids to the station. Tend to die if not well protected.
+**Economic footing:** A small number of ships spawn at the start of each wave and attempt to harvest rare metal from the nearest asteroids to the station. Tend to die if not well protected.
 
-Upgrade Bonus: Increase the number and power of ships spawned
+**Upgrade Bonus:** Increase the number and power of ships spawned
 
-Potential Implementation Issues: High potential to render the player redundant if tuned to be too powerful. May require art, but can easily use recoloured versions of basic player hulls.
+**Potential Implementation Issues:** High potential to render the player redundant if tuned to be too powerful. May require art, but can easily use recoloured versions of basic player hulls.
 
 ### Defence Matrix
-Description: This module can project a shield around the station that reduces damage taken by you and other allied ships in range by a small amount. Alternatively, the shields can be reconfigured to contain escaping asteroid debris that would typically escape into space during the refining process, increasing your rare metals yield.
+**Description:** This module can project a shield around the station that reduces damage taken by you and other allied ships in range by a small amount. Alternatively, the shields can be reconfigured to contain escaping asteroid debris that would typically escape into space during the refining process, increasing your rare metals yield.
 
-Military footing: Projects a shield around the station that reduces damage taken by #% for allied ships.
-Economic footing: Increases rare metal income by #%
-Upgrade Bonus: 10%->15%->20%->25%->30%
-Potential Implementation Issues: Art for the shield might be hard to make look good? The economic one is as simple as multiplying a number at the end of a run, would be cool to have art for it, but that’s out of scope for now.
+**Military footing:** Projects a shield around the station that reduces damage taken by #% for allied ships.
+
+**Economic footing:** Increases rare metal income by #%
+
+**Upgrade Bonus:** 10%->15%->20%->25%->30%
+
+**Potential Implementation Issues:** Art for the shield might be hard to make look good? The economic one is as simple as multiplying a number at the end of a run, would be cool to have art for it, but that’s out of scope for now.
+
 ### Gravity Defence Cannons
-Description: This module adds a number of cannons to the space station that occasionally fire blasts of force, knocking away enemy projectiles and ships. Alternatively, the cannons can be reconfigured to very slowly pull asteroids towards the station, this effect is global, but very weak.
+**Description:** This module adds a number of cannons to the space station that occasionally fire blasts of force, knocking away enemy projectiles and ships. Alternatively, the cannons can be reconfigured to very slowly pull asteroids towards the station, this effect is global, but very weak.
 
-Military footing: Fires a gravity cannon every 10 seconds at in a 25 degree cone that will knock as many enemies as possible back a short distance.
-Economic footing: Pulls asteroids towards the station VERY slowly, making it easier for the player or auto-fleets to bring them back the rest of the way.
-Upgrade Bonus: Military: 10/9/8/7/5 seconds, 25/30/35/40/50 degree cone. Both: Each upgrade increases momentum applied slightly.
+**Military footing:** Fires a gravity cannon every 10 seconds at in a 25 degree cone that will knock as many enemies as possible back a short distance.
+**Economic footing:** Pulls asteroids towards the station VERY slowly, making it easier for the player or auto-fleets to bring them back the rest of the way.
+**Upgrade Bonus:** Military: 10/9/8/7/5 seconds, 25/30/35/40/50 degree cone. Both: Each upgrade increases momentum applied slightly.
 Potential Implementation Issues: Might be computationally expensive for the grav cannon to calculate the perfect cone placement each time? Could just divide it into pizza slices and have it choose the best slice. Have to be careful about economic footing not completely trivialising the asteroid mechanic.
-### Name
-Description: This module...
 
-Military footing: ...
-Economic footing: ...
-Upgrade Bonus: ...
-Potential Implementation Issues: …
+### Name
+**Description:** This module...
+
+**Military footing:** ...
+
+**Economic footing:** ...
+
+**Upgrade Bonus:** ...
+
+**Potential Implementation Issues:** …
 
 ![Space station in build mode vs combat](https://cdn.discordapp.com/attachments/819755549993336874/827068440950865951/unknown.png)
 
