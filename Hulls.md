@@ -6,9 +6,9 @@ Hulls are broken down into 3 categories Corvette(Small)/Destroyer(Medium)/Battle
 # What is *not* a hull?
 Hulls primarily affect the base statistics of your ship that can then be modified later by things like weapon choice and modules. There is a potential in the future to give each hull its own unique ability, though that is not currently within scope.
 
-Ship weapons (A hull affects how many weapons you start with, but no which weapon they can be)
-Modules (The hull dictates how many modules you may eventually use, but does not affect what those modules are.)
-Space station upgrades (Kind of - The hulls are purchased through a space station shop. Additionally, until you have upgraded the space station to a certain point, you may not purchase destroyer or battleship hulls)
+* Ship weapons (A hull affects how many weapons you start with, but no which weapon they can be)
+* Modules (The hull dictates how many modules you may eventually use, but does not affect what those modules are.)
+* Space station upgrades (Kind of - The hulls are purchased through a space station shop. Additionally, until you have upgraded the space station to a certain point, you may not purchase destroyer or battleship hulls)
 
 # Corvette Hulls
 ## What is a ‘Corvette’?
