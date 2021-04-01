@@ -2,11 +2,11 @@
 Modules are powerful upgrades to your ship that can be placed tetris-style into module slots on your ship. They range in size from 1x1 (Basic Modules) to 1x2 (Custom Modules) and finally 1x4 or 2x2 (Boss Modules). Modules can be unlocked in a variety of ways, with basic modules starting unlocked and can be purchased with scrap at any time, custom modules being unlocked between rounds at the space station shop and boss modules randomly dropping from bosses. Will some of the Modules with more “blocks” sometimes be oddly shaped? Like the 2x2 with 4 blocks total, would that ever be an L shape, or would it always be square? Perhaps examine this in terms of whether it’s an extra challenge, or just plain frustrating - you already have to be careful in what you choose in case you max out your space quickly, does this need to be there?
 AidenM - Suggestion* L shapes or peculiar shaped modules could be called “Warped Module” or “Infected Module”, which may be “challenge” modules which change the game play drastically on the run with positive and negative effects, similar to blue items in risk of rain, or cursed items in synthetic. Love this idea!
 # What is *not* a module?
-Any character progression that you choose at the start of the run, before starting, is not a ‘ship module’. These things include:
-Ship Weapons (Chosen before launch?)Could perhaps be the first option, like as you’re escaping, you’re told you can only grab one weapon before leaving, and that choice is the weapon you begin with?
-Ship Hull (Chosen before launch) (What does Hull mean here? Space/size of the ship and how many modules it can take?)
-Space Station Upgrades (Totally different progression system)
-Perhaps some unique ship ability chosen at the start of the run? (If dev-time allows)
+* Any character progression that you choose at the start of the run, before starting, is not a ‘ship module’. These things include:
+* Ship Weapons (Chosen before launch?)Could perhaps be the first option, like as you’re escaping, you’re told you can only grab one weapon before leaving, and that choice is the weapon you begin with?
+* Ship Hull (Chosen before launch) (What does Hull mean here? Space/size of the ship and how many modules it can take?)
+* Space Station Upgrades (Totally different progression system)
+* Perhaps some unique ship ability chosen at the start of the run? (If dev-time allows)
 # Basic Modules
 ## What is a ‘basic module’?
 A basic module is typically one that provides an incremental change to your ship. This is not to say that they are not powerful, in fact many of them will be somewhat required to perform well. For this reason these modules are always available and consume minimal amounts of the resource that limits your build options (Module space).
