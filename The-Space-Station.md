@@ -45,9 +45,12 @@ Examples of a station module (How many do we want? 12? [4 per station tier])
 **Description:** This module adds a number of cannons to the space station that occasionally fire blasts of force, knocking away enemy projectiles and ships. Alternatively, the cannons can be reconfigured to very slowly pull asteroids towards the station, this effect is global, but very weak.
 
 **Military footing:** Fires a gravity cannon every 10 seconds at in a 25 degree cone that will knock as many enemies as possible back a short distance.
+
 **Economic footing:** Pulls asteroids towards the station VERY slowly, making it easier for the player or auto-fleets to bring them back the rest of the way.
+
 **Upgrade Bonus:** Military: 10/9/8/7/5 seconds, 25/30/35/40/50 degree cone. Both: Each upgrade increases momentum applied slightly.
-Potential Implementation Issues: Might be computationally expensive for the grav cannon to calculate the perfect cone placement each time? Could just divide it into pizza slices and have it choose the best slice. Have to be careful about economic footing not completely trivialising the asteroid mechanic.
+
+**Potential Implementation Issues:** Might be computationally expensive for the grav cannon to calculate the perfect cone placement each time? Could just divide it into pizza slices and have it choose the best slice. Have to be careful about economic footing not completely trivialising the asteroid mechanic.
 
 ### Name
 **Description:** This module...
