@@ -5,10 +5,10 @@ Weapons should be built with an eye to variety and compatibility with modules. T
 Weapons are not customizable after the initial ship selection (At Least not in the current scope of the game). A player will choose their weapon(s) at the start of a run, and will be committed to that choice until the start of their next run.
 
 Customization options that are *not* weapons include:
-Ship Modules
-Ship Hull (Chosen at the same time as weapons and determine how many you have)
-Space Station Upgrades (Totally different progression system)
-Perhaps some unique ship ability chosen at the start of the run? (If dev-time allows)
+* Ship Modules
+* Ship Hull (Chosen at the same time as weapons and determine how many you have)
+* Space Station Upgrades (Totally different progression system)
+* Perhaps some unique ship ability chosen at the start of the run? (If dev-time allows)
 
 ## Proposed Weapons
 Below is a list of potential candidates for weapons that could be implemented into the game:
