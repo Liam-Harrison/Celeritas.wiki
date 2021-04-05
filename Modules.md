@@ -99,8 +99,7 @@ Weapon damage:
 * Mine converter: Initial: Drops 3 mines, 100 unit* activation radius +1, +20 each level.
 * Knockback: Initial: 100% of projectile damage applied as rear momentum +75% each level.
 * Collateral damage: 100% ally damage, 30% increased damage -5%, +15% each level.
-* Projectiles Return to you: 
-* Initial: Projectiles return 20% of the distance +20% per level, projectiles that make it back head out again.
+* Projectiles Return to you: Initial: Projectiles return 20% of the distance +20% per level, projectiles that make it back head out again.
 * Projectiles Move in a angular wave pattern: 
 * Initial: 100 unit wave distance, +100% projectile distance+speed +50, +50%, +50% each level.
 * Projectiles Detonate on contact with enemies
