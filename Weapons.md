@@ -16,41 +16,41 @@ Below is a list of potential candidates for weapons that could be implemented in
 ### Autocannon
 Description: The standard loadout equipped on civilian and trading vessels, typically designed for the destruction of asteroids and space debris. Has a high fire rate of small projectiles ideal for screening a large number of small targets.
 
-Pros: High Fire Rate, Good Damage 
-Cons: Low accuracy, Bullets can only hit a single target, low damage per bullet.
-Potential Implementation Issues: Most modules are likely to be implemented using this weapon as their test-bed, so hopefully they should all function well with this from the start. High fire rate may be a concern late-game for performance.
+* Pros: High Fire Rate, Good Damage 
+* Cons: Low accuracy, Bullets can only hit a single target, low damage per bullet.
+* Potential Implementation Issues: Most modules are likely to be implemented using this weapon as their test-bed, so hopefully they should all function well with this from the start. High fire rate may be a concern late-game for performance.
 
 ### Overcharged Docking Clamps
 Description: Two large magnetic clamps, typically used to grab two sides of a ship to allow for easy docking. These docking clamps have been massively overcharged well beyond their safety limits, allowing them to slam together and crush any ship caught between them.
 
-Pros: Enormous damage, large area of effect
-Cons: Very slow attack speed, Very short range.
-Potential Implementation Issues: Projectile logic may break down a bit here, likely solution is generating a large invisible projectile in the area where the clamp animation plays. We will need a ‘ghost clamp’ art asset that can be used to represent chained and multiple projectile clamps.
+* Pros: Enormous damage, large area of effect
+* Cons: Very slow attack speed, Very short range.
+* Potential Implementation Issues: Projectile logic may break down a bit here, likely solution is generating a large invisible projectile in the area where the clamp animation plays. We will need a ‘ghost clamp’ art asset that can be used to represent chained and multiple projectile clamps.
 
 ### Mining Laser
 Description: A powerful mining laser that emits a precision beam of energy. Ionicly charged leading pathways allow the laser to inherently track to where the pilot aims. 
 
-Pros: Perfect accuracy, No travel time, Constant ‘Attack speed’
-Cons: Low damage, moderate range
-Potential Implementation Issues: We need to be careful about how we implement the base weapon here. I know Aiden and Liam H had some good ideas about drawing a path to an instantly fired projectile? The beam should also potentially curve, so that even if the turret can’t keep up, the beam will always hit where the mouse is aiming.
+* Pros: Perfect accuracy, No travel time, Constant ‘Attack speed’
+* Cons: Low damage, moderate range
+* Potential Implementation Issues: We need to be careful about how we implement the base weapon here. I know Aiden and Liam H had some good ideas about drawing a path to an instantly fired projectile? The beam should also potentially curve, so that even if the turret can’t keep up, the beam will always hit where the mouse is aiming.
 
 ### Shrapnel Cannon
 Description: Fire collected masses of space debris at enormous speeds in front of the ship, after traveling a very short distance, the masses break apart into many smaller projectiles that drench an entire area in low damage debris.
 
-Pros: Fantastic area coverage, high damage at short range
-Cons: Low attack speed, low damage at long range, projectiles slow down over time (Despawn at 0 speed)
-Potential Implementation Issues: The child projectiles should only spawn more child projectiles when performing projectile logic behaviours, otherwise there’s too much potential for recursion. Child projectiles should inherit properties of parent projectiles however.
+* Pros: Fantastic area coverage, high damage at short range
+* Cons: Low attack speed, low damage at long range, projectiles slow down over time (Despawn at 0 speed)
+* Potential Implementation Issues: The child projectiles should only spawn more child projectiles when performing projectile logic behaviours, otherwise there’s too much potential for recursion. Child projectiles should inherit properties of parent projectiles however.
 
 ### Sunburst Plasma Cannon
 Description: Hold down the weapon button to charge up your attack; the longer you hold it, the larger the projectile will be (up to a maximum size). Once it has been shot, a large, slow projectile will be released, which shoots many small short-range projectiles around it, perhaps in a spiral pattern.
-Pros: Great AOE damage, the large bullet may penetrate enemies (?) or cause heavy damage
-Cons: Slow projectile would make hitting distant or very fast targets difficult. Unless you get a mod to make the projectile faster. C:
-Potential Implementation Issues: Holding down the trigger to charge up the weapon is new. Might cause some weird effects with modules. Imagine this with nova! Also, might cause too many bullets on the screen; though the little projectiles should have a very short lifespan/range, so hopefully not. Also need to avoid recursion.
+* Pros: Great AOE damage, the large bullet may penetrate enemies (?) or cause heavy damage
+* Cons: Slow projectile would make hitting distant or very fast targets difficult. Unless you get a mod to make the projectile faster. C:
+* Potential Implementation Issues: Holding down the trigger to charge up the weapon is new. Might cause some weird effects with modules. Imagine this with nova! Also, might cause too many bullets on the screen; though the little projectiles should have a very short lifespan/range, so hopefully not. Also need to avoid recursion.
 
 ### Weapon Name
 Description: 
-Pros: 
-Cons: 
-Potential Implementation Issues: 
+* Pros: 
+* Cons: 
+* Potential Implementation Issues: 
 
 
