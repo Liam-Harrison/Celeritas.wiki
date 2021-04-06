@@ -1,13 +1,12 @@
 ### This page contains documentation on a system that is a significant work in progress. Please make sure to discuss with other team members prior to implementing these features.
 
 # How do modules work?
-Modules are powerful upgrades to your ship that can be placed tetris-style into module slots on your ship. They range in size from 1x1 (Basic Modules) to 1x2 (Custom Modules) and finally 1x4 or 2x2 (Boss Modules). Modules can be unlocked in a variety of ways, with basic modules starting unlocked and can be purchased with scrap at any time, custom modules being unlocked between rounds at the space station shop and boss modules randomly dropping from bosses. Will some of the Modules with more “blocks” sometimes be oddly shaped? Like the 2x2 with 4 blocks total, would that ever be an L shape, or would it always be square? Perhaps examine this in terms of whether it’s an extra challenge, or just plain frustrating - you already have to be careful in what you choose in case you max out your space quickly, does this need to be there?
+Modules are powerful upgrades to your ship that can be placed tetris-style into module slots on your ship. They range in size from 1x1 (Basic Modules) to 1x2 (Custom Modules) and finally 1x4 or 2x2 (Boss Modules). Modules can be unlocked in a variety of ways, with basic modules starting unlocked and can be purchased with scrap at any time, custom modules being unlocked between rounds at the space station shop and boss modules randomly dropping from bosses. 
 
-AidenM - Suggestion* L shapes or peculiar shaped modules could be called “Warped Module” or “Infected Module”, which may be “challenge” modules which change the game play drastically on the run with positive and negative effects, similar to blue items in risk of rain, or cursed items in synthetic. Love this idea!
 # What is *not* a module?
 Any character progression that you choose at the start of the run, before starting, is not a ‘ship module’. These things include:
-* Ship Weapons (Chosen before launch?)Could perhaps be the first option, like as you’re escaping, you’re told you can only grab one weapon before leaving, and that choice is the weapon you begin with?
-* Ship Hull (Chosen before launch) (What does Hull mean here? Space/size of the ship and how many modules it can take?)
+* Ship Weapons (Chosen before launch)
+* Ship Hull (Chosen before launch)
 * Space Station Upgrades (Totally different progression system)
 * Perhaps some unique ship ability chosen at the start of the run? (If dev-time allows)
 # Basic Modules
@@ -42,7 +41,7 @@ A custom module is a module that you can bring a limited number of to a mission.
 * Projectile Travel distance
 * Projectiles drain your shields to fire, dealing bonus damage based on your maximum shields.
 * Projectile Compressor (Massively increases damage and size of projectiles based on your projectile count, reduces maximum number of projectiles to 1.)
-* Shield Burn (Disables your shield, instead burning nearby enemies for a % of what your max shield would be) Is this on contact or when hit by projectiles? Or just by close proximity?
+* Shield Burn (Disables your shield, instead burning nearby enemies for a % of what your max shield would be)
 * Energy Convalescence Drive (Projectiles do more damage based on distance traveled)
 * Containment Module (Deal extra damage and fire additional projectiles when you spend a certain period of time without firing)
 
@@ -79,7 +78,7 @@ Most if not all projectile behaviour modules. Typically projectiles fire in a st
 How many modules will fit in a ship?
 This obviously greatly depends on the size of the ship you choose to bring into the mission. With larger hulls containing more slots, additionally, smaller ships may decide it to be worth forgoing a boss module to fit in 4 extra basic modules, or vice versa.
 
-With a run expected to go for 30 minutes, with a shop every 1-2 minutes, we can expect the player to desire a meaningful upgrade at least half the time. As a result, the largest hulls should aim to fit at least 10-12 unique modules, with 3 of those being boss modules. Small hulls are not expected to consistently complete a full run, and therefore require fewer max slots, as they will have lesser opportunity to buy additional modules. (What does this sentence mean? “Consistently complete the game”, “can get away with fewer slots” - please reword this)
+With a run expected to go for 30 minutes, with a shop every 1-2 minutes, we can expect the player to desire a meaningful upgrade at least half the time. As a result, the largest hulls should aim to fit at least 10-12 unique modules, with 3 of those being boss modules. Small hulls are not expected to consistently complete a full run, and therefore require fewer max slots, as they will have lesser opportunity to buy additional modules.
 
 A small ship should be able to fit all the modules a player would be likely to encounter on their first run. If we anticipate the first boss to be our initial progression wall, they will not need to account for a 2x2 slot. Additionally, a new player will not have encountered the shop, and so will not have unlocked modules that require 1x2 slots. As a result (Assuming the first boss is 10 minutes into a run), a basic ship have at least 6 slots. 
 
@@ -88,9 +87,9 @@ Larger hulls, on the other hand, will likely top out at 24 slots, with the vario
 ![Modules system concept](https://cdn.discordapp.com/attachments/819755549993336874/827057007038169088/unknown.png)
 
 ## Module Upgrades
-Modules are built and upgraded through the use of ‘scrap’. This is a resource collected by destroying enemies. Typically you will not be limited too much from *constructing* modules by the scrap, there is a just a small cost to stop you from buying every basic module in the game on the first wave. The lions share of your scrap will be going into upgrades. It was also suggested we look at the question of whether “If you're out from the base, do you pick up meteorite and space junk, or is that an upgrade you make to the ship?” Perhaps this can be incorporated here once we answer those questions, could be brought back to station to be processed into extra scrap metal
+Modules are built and upgraded through the use of ‘scrap’. This is a resource collected by destroying enemies. Typically you will not be limited too much from *constructing* modules by the scrap, there is a just a small cost to stop you from buying every basic module in the game on the first wave. The lions share of your scrap will be going into upgrades.
 
-Upgrades increase in cost exponentially with each level (this is good, can work with this in the story too), with no level cap. There may be room later in development to have certain break-point levels for module upgrades that provide a choice the specializes that module. For the most part however, module upgrades are simply numbers upgrades. Here are some examples of modules progression:
+Upgrades increase in cost exponentially with each level, with no level cap. There may be room later in development to have certain break-point levels for module upgrades that provide a choice the specializes that module. For the most part however, module upgrades are simply numbers upgrades. Here are some examples of modules progression:
 
 * Weapon damage: Initial 15% increased damage +10% each level.
 * Ship speed/acceleration: Initial 10% max speed, 20% acceleration +10, +15 each level.
