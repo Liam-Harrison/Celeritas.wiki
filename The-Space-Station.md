@@ -10,7 +10,7 @@ Whilst the station does provide many upgrades that will assist a player during t
 
 ## Systems not customized by the Space Station include:
 
-Pretty much nothing. All systems are impacted in some way by this system. If a system is completely untouched by space station upgrades, new upgrades should be added to allow for that.
+* Pretty much nothing. All systems are impacted in some way by this system. If a system is completely untouched by space station upgrades, new upgrades should be added to allow for that.
 
 # Station Modules
 ## What is a ‘station module’?
