@@ -75,23 +75,23 @@ As the player progresses through the story and makes it steadily further and fur
 ### Tier 1
 Description: A basic trading station. Has probably seen better times and could definitely use an extra roomba or two.
 
-Max Hull Size: Corvette
-Number of station module slots: 4
-In-run health: 1000 
+* Max Hull Size: Corvette
+* Number of station module slots: 4
+* In-run health: 1000 
 
 ### Tier 2
 Description: With some upgrades, WD40 and aesthetic improvements, now we’re starting to look like a real military operation. 
 
-Max Hull Size: Destroyer
-Number of station module slots: 8
-In-run health: 1500 
+* Max Hull Size: Destroyer
+* Number of station module slots: 8
+* In-run health: 1500 
 
 ### Tier 3
 Description: The station now rivals the great battle forts that once guarded the core-worlds, if we can’t fight off the infection with this then that doesn’t bode well for humanity at large...
 
-Max Hull Size: Battleship
-Number of station module slots: 12
-In-run health: 2500 
+* Max Hull Size: Battleship
+* Number of station module slots: 12
+* In-run health: 2500 
 
 # Station Shops
 ## What are the station shops?
