@@ -20,63 +20,63 @@ A player using a Corvette hull should not expect to be able to complete a run, a
 ## Corvette Hull Statistics* (To be updated based on balance/design changes)
 ### Minnow Class Corvette (Default starting ship)
 One-line: Very basic and fast ship that will allow players to get a feel for the controls in their first few missions.
-Module Slots: 8
-Weapons: 1
-Speed: 400
-Mass: 1
-Turning Speed: 500 
-Base Health: 100
-Base Shields: 50
+* Module Slots: 8
+* Weapons: 1
+* Speed: 400
+* Mass: 1
+* Turning Speed: 500 
+* Base Health: 100
+* Base Shields: 50
 
 ### Sandpiper Class Corvette
 One-line: Extremely high turning speed allows this ship to retarget and dodge on a dime.
-Module Slots: 10
-Weapons: 1
-Speed: 300
-Mass: 2
-Turning Speed: 1000 
-Base Health: 100
-Base Shields: 100
+* Module Slots: 10
+* Weapons: 1
+* Speed: 300
+* Mass: 2
+* Turning Speed: 1000 
+* Base Health: 100
+* Base Shields: 100
 
 ### --3-- Class Corvette
 One-line: This fast and comparatively durable corvette sports 2 weapons at the cost of turn-speed and module slots.
-Module Slots: 10
-Weapons: 2
-Speed: 400
-Mass: 3
-Turning Speed: 250 
-Base Health: 100
-Base Shields: 100
+* Module Slots: 10
+* Weapons: 2
+* Speed: 400
+* Mass: 3
+* Turning Speed: 250 
+* Base Health: 100
+* Base Shields: 100
 
 ### --4-- Class Corvette
 One-line: This generalist corvette supports good offensive power at the cost of defence.
-Module Slots: 12
-Weapons: 2
-Speed: 350
-Mass: 2
-Turning Speed: 350 
-Base Health: 75
-Base Shields: 50
+* Module Slots: 12
+* Weapons: 2
+* Speed: 350
+* Mass: 2
+* Turning Speed: 350 
+* Base Health: 75
+* Base Shields: 50
 
 ### Killdeer Class Corvette
 One-line: This ship pushes customizability and durability to limit of the corvette class, at the cost of offence and turning speed.
-Module Slots: 14
-Weapons: 1
-Speed: 400
-Mass: 2
-Turning Speed: 300 
-Base Health: 125
-Base Shields: 75
+* Module Slots: 14
+* Weapons: 1
+* Speed: 400
+* Mass: 2
+* Turning Speed: 300 
+* Base Health: 125
+* Base Shields: 75
 
 ### Butcherbird Class Strike-Corvette
 One-line: An experimental prototype corvette sporting a range of bleeding edge technology. Unlocked in the very-late game.
-Module Slots: 14
-Weapons: 3
-Speed: 500
-Mass: 3
-Turning Speed: 500 
-Base Health: 300
-Base Shields: 150
+* Module Slots: 14
+* Weapons: 3
+* Speed: 500
+* Mass: 3
+* Turning Speed: 500 
+* Base Health: 300
+* Base Shields: 150
 
 
 # Destroyer Hulls
@@ -89,53 +89,53 @@ In-game, destroyer hulls should be able to match battleship-class hulls in one a
 
 ### --1-- Class Destroyer
 One-line: A basic generalist destroyer, capable of a wide range of roles with the right upgrades.
-Module Slots: 16
-Weapons: 2
-Speed: 250
-Mass: 6
-Turning Speed: 300
-Base Health: 250
-Base Shields: 150
+* Module Slots: 16
+* Weapons: 2
+* Speed: 250
+* Mass: 6
+* Turning Speed: 300
+* Base Health: 250
+* Base Shields: 150
 
 ### --2-- Class Destroyer
 One-line: This destroyer focuses on ramming its huge mass into opponents for maximum damage.
-Module Slots: 18
-Weapons: 1
-Speed: 500
-Mass: 20
-Turning Speed: 150
-Base Health: 500
-Base Shields: 50
+* Module Slots: 18
+* Weapons: 1
+* Speed: 500
+* Mass: 20
+* Turning Speed: 150
+* Base Health: 500
+* Base Shields: 50
 
 ### --3-- Class Destroyer
 One-line: This destroyer eschews customizability and shield generators for maximum firepower.
-Module Slots: 14
-Weapons: 4
-Speed: 200
-Mass: 8
-Turning Speed: 200
-Base Health: 300
-Base Shields: 0
+* Module Slots: 14
+* Weapons: 4
+* Speed: 200
+* Mass: 8
+* Turning Speed: 200
+* Base Health: 300
+* Base Shields: 0
 
 ### --4-- Class Destroyer
 One-line: The down armoured destroyer hull has been somewhat gutted for shield generators and customizability.
-Module Slots: 20
-Weapons: 2
-Speed: 200
-Mass: 5
-Turning Speed: 200
-Base Health: 75
-Base Shields: 350
+* Module Slots: 20
+* Weapons: 2
+* Speed: 200
+* Mass: 5
+* Turning Speed: 200
+* Base Health: 75
+* Base Shields: 350
 
 ### --5-- Class Destroyer
 One-line: This powerful destroyer is slow, but can match some battleships in a slugfest.
-Module Slots: 18
-Weapons: 3
-Speed: 150
-Mass: 10
-Turning Speed: 400
-Base Health: 400
-Base Shields: 400
+* Module Slots: 18
+* Weapons: 3
+* Speed: 150
+* Mass: 10
+* Turning Speed: 400
+* Base Health: 400
+* Base Shields: 400
 
 *statistic numbers provided here for things like speed are relative, and do not necessarily correspond to in-engine values.
 # Battleship Hulls
@@ -147,50 +147,50 @@ In-game, aircraft and LRBM’s don’t exist! So battleships are the ultimate ex
 ## Battleship Hull Statistics* (To be updated based on balance/design changes)
 ### --1-- Class Battleship
 One-line: This is a relatively small battleship, fast for it’s class. Thankfully, it’s still a battleship and therefore enormous.
-Module Slots: 22
-Weapons: 4
-Speed: 200
-Mass: 30
-Turning Speed: 150
-Base Health: 500
-Base Shields: 250
+* Module Slots: 22
+* Weapons: 4
+* Speed: 200
+* Mass: 30
+* Turning Speed: 150
+* Base Health: 500
+* Base Shields: 250
 
 ### --2-- Class Battleship
 One-line: A generalist ship-of-the-line, used by militaries everywhere, before the plague.
-Module Slots: 26
-Weapons: 5
-Speed: 150
-Mass: 40
-Turning Speed: 125
-Base Health: 750
-Base Shields: 250
+* Module Slots: 26
+* Weapons: 5
+* Speed: 150
+* Mass: 40
+* Turning Speed: 125
+* Base Health: 750
+* Base Shields: 250
 
 ### --3-- Class Battleship
 One-line: An experimental ship attempting to convert excess engine power to shields. Unfortunately the conversion process is inefficient, leaving you slow, but well protected.
-Module Slots: 24
-Weapons: 4
-Speed: 100
-Mass: 50
-Turning Speed: 150
-Base Health: 500
-Base Shields: 1000
+* Module Slots: 24
+* Weapons: 4
+* Speed: 100
+* Mass: 50
+* Turning Speed: 150
+* Base Health: 500
+* Base Shields: 1000
 
 ### --4-- Class Battleship
 One-line: Less a ship and more an enormous hunk of metal rocketed through space by comically oversized engines. Yay may not have much in the way of guns, but you will win EVERY game of chicken.
-Module Slots: 26
-Weapons: 2
-Speed: 700
-Mass: 100
-Turning Speed: 50
-Base Health: 900
-Base Shields: 250
+* Module Slots: 26
+* Weapons: 2
+* Speed: 700
+* Mass: 100
+* Turning Speed: 50
+* Base Health: 900
+* Base Shields: 250
 
 ### --5-- Class Titanship
 One-line: This behemoth of a vessel is the largest ship that the station could possibly support, you’re slow, unyielding and unshielded, but hell have no wrath like your guns.
-Module Slots: 30
-Weapons: 6
-Speed: 75
-Mass: 100
-Turning Speed: 50
-Base Health: 1000
-Base Shields: 0
+* Module Slots: 30
+* Weapons: 6
+* Speed: 75
+* Mass: 100
+* Turning Speed: 50
+* Base Health: 1000
+* Base Shields: 0
