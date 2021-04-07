@@ -4,12 +4,17 @@ Weapons are modules you can add to your ship that are able to damage enemies.  T
 
 ## Codebase
 
-Base:
+__Base:__
+
 Logic: [Assets/Scripts/Game/Entities/WeaponEntity](https://github.com/Liam-Harrison/Celeritas/blob/main/Assets/Scripts/Game/Entities/WeaponEntity.cs)
+
 Data: [Assets/Scripts/Scriptables/Data/WeaponData](https://github.com/Liam-Harrison/Celeritas/blob/main/Assets/Scripts/Scriptables/Data/WeaponData.cs)
 
-Implemented Entities:
+
+__Implemented Entities:__
+
 Data: [Assets/Gamedata/Weapons](https://github.com/Liam-Harrison/Celeritas/tree/main/Assets/GameData/Weapons)
+
 Prefabs: [Assets/Prefabs/Weapons](https://github.com/Liam-Harrison/Celeritas/tree/main/Assets/Prefabs/Weapons)
 
 ## Generic
@@ -103,7 +108,7 @@ NB. This guide assumes you have already created any projectile and effect entiti
 
 //TODO: add pages for all weapon types & link here
 
-weapon_autocannon
-weapon_basic_charge
-weapon_gun
-weapon_gun_tracking
+* weapon_autocannon
+* weapon_basic_charge
+* weapon_gun
+* weapon_gun_tracking
