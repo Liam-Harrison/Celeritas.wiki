@@ -72,11 +72,58 @@ Projectile Spawn: [The point projectiles spawn from (as a Transform).  Generally
 
 ### How To Add New Weapon Logic
 
-//TODO: add guide
+0. [Remember to read the style guide](https://github.com/Liam-Harrison/Celeritas/wiki/Programming-Conventions) if you haven't already!
+
+1. Weapon logic is almost entirely coded in [WeaponEntity](https://github.com/Liam-Harrison/Celeritas/blob/main/Assets/Scripts/Game/Entities/WeaponEntity.cs). (There may be some small edits elsewhere, for example adding to the PlayerController.)
+
+2. You can more or less add your logic how you would in any C# class (as long as you keep the programming conventions in mind).  However, some things to keep in mind...
+
+3. __Set initial/default values in Initialize()__ This ensures that everything gets set correctly! Also it keeps things neat, so everyone knows where to find stuff if it needs to be tweaked.
+
+4. __Add any checking logic to Update()__ Unless you really know what you're doing, this is the place to put things.
+
+5. Checking bools in an if statement every update seems to be more efficient than coroutines when it comes to weapons - if you're not sure what you should be using, default to bools, but also Liam Harrison will know for sure which is better.
+
+![Current WeaponEntity Update method (08/04/2021)](https://cdn.discordapp.com/attachments/362621360285155328/829690219686789170/WeaponEntity_update.PNG)
 
 ### How To Add New Data Fields
 
-//TODO: add guide
+0. [Remember to read the style guide](https://github.com/Liam-Harrison/Celeritas/wiki/Programming-Conventions) if you haven't already!
+
+1. Edit [the generic WeaponData script](https://github.com/Liam-Harrison/Celeritas/blob/main/Assets/Scripts/Scriptables/Data/WeaponData.cs), not any of the data files found in [Assets/Gamedata/Weapons](https://github.com/Liam-Harrison/Celeritas/tree/main/Assets/GameData/Weapons).  This ensures that all the weapons get your new fields!  Also that you don't break anything.  (Theoretically.)
+
+2. You need to add two things - the variable itself, which holds the information, as well as a getter, which allows Unity to actually use the data.
+
+3. An Example - Charge & MaxCharge
+
+```csharp
+	[SerializeField, Title("Charge")] private bool charge;
+	[SerializeField, ShowIf(nameof(charge))] private float maxCharge;
+```
+
+![The config options for charge in Unity](https://cdn.discordapp.com/attachments/362621360285155328/829698636522848296/charge_config.PNG)
+
+We use SerializeField rather than public variables, [as outlined in the style guide](https://github.com/Liam-Harrison/Celeritas/wiki/Programming-Conventions).  Title("Some Title") tells Unity to put a title above this variable in its config panel.  ShowIf(nameof(variablename)) tells Unity to only show this field if variablename is true (ie, the tickybox is checked).
+
+This is all the code you need to have it show up in the config panel.  HOWEVER, there's absolutely no point in having data if you're not using it for anything, so you also need to let other scripts access the data.  (But if you can see the fields in Unity but they don't seem to do anything, double-check this next bit is correct.  It may be the problem.)
+
+```csharp
+	/// <summary>
+	/// Is this a charge weapon?
+	/// </summary>
+	public bool Charge { get => charge; }
+
+	/// <summary>
+	/// The maximum limit to charge to.
+	/// </summary>
+	public float MaxCharge { get => maxCharge; }
+```
+
+The <summary> tags are very useful magic that let intelliSense give you some information about what the variable actually does when you're coding in another file.  If you forget to do this bit all the other programmers will be some combination of sad, mad, and confused.  As you can see in the example, you don't need to write a lot!  No stress! Just write a tiny summary, you can do it!
+
+If you haven't come across the syntax for the getters before, it's an [expression-bodied member](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/statements-expressions-operators/expression-bodied-members), which is basically just a way of writing boilerplate code in a shorter, easier-to-read format.
+
+4. Once you save your edits, your new fields should be available on _all WeaponData objects_.  If you've added something that requires a value to be added, remember to do so for all weapons! (But try to structure things so you only need to edit in the case of non-default values, if possible.)
 
 ### How To Add A New Weapon
 
