@@ -25,6 +25,8 @@ Weapons get their logic from the WeaponEntity script, and base their data file o
 
 These are the currently available options for weapon data.
 
+![Autocanon weapon data](https://cdn.discordapp.com/attachments/362621360285155328/829337640842166332/autocanon_data.PNG)
+
 __Common__
 
 Title: [the name of the weapon]
@@ -59,16 +61,16 @@ Max Charge: [how much energy can this weapon hold?]
 
 [NB: charge time is taken from the rate of fire variable above]
 
-![Autocanon weapon data](https://cdn.discordapp.com/attachments/362621360285155328/829337640842166332/autocanon_data.PNG)
-
 ### Generic: Weapon Entity Configuration
+
+![WeaponEntity config](https://cdn.discordapp.com/attachments/362621360285155328/829337644843401226/WeaponEntityConfig.PNG)
 
 __Weapon Entity (Script)__
 Has Default Effects: [Y/N, check if the weapon has any particular effects by default, which will allow you to add the effect(s) and their base levels.]
 Damage: [Possibly contact damage? There is some debate, and it may disappear.]
 Projectile Spawn: [The point projectiles spawn from (as a Transform).  Generally will be a child of this object.] 
 
-![WeaponEntity config](https://cdn.discordapp.com/attachments/362621360285155328/829337644843401226/WeaponEntityConfig.PNG)
+
 
 ### How To Add New Weapon Logic
 
@@ -97,26 +99,26 @@ Projectile Spawn: [The point projectiles spawn from (as a Transform).  Generally
 3. An Example - Charge & MaxCharge
 
 ```csharp
-	[SerializeField, Title("Charge")] private bool charge;
-	[SerializeField, ShowIf(nameof(charge))] private float maxCharge;
+[SerializeField, Title("Charge")] private bool charge;
+[SerializeField, ShowIf(nameof(charge))] private float maxCharge;
 ```
 
 ![The config options for charge in Unity](https://cdn.discordapp.com/attachments/362621360285155328/829698636522848296/charge_config.PNG)
 
 We use SerializeField rather than public variables, [as outlined in the style guide](https://github.com/Liam-Harrison/Celeritas/wiki/Programming-Conventions).  Title("Some Title") tells Unity to put a title above this variable in its config panel.  ShowIf(nameof(variablename)) tells Unity to only show this field if variablename is true (ie, the tickybox is checked).
 
-This is all the code you need to have it show up in the config panel.  HOWEVER, there's absolutely no point in having data if you're not using it for anything, so you also need to let other scripts access the data.  (But if you can see the fields in Unity but they don't seem to do anything, double-check this next bit is correct.  It may be the problem.)
+This is all the code you need to have it show up in the config panel.  HOWEVER, there's absolutely no point in having data if you're not using it for anything, so you also need to let other scripts access the data.  (If you can see the fields in Unity but they don't seem to do anything, double-check this next bit is correct.  It may be the problem.)
 
 ```csharp
-	/// <summary>
-	/// Is this a charge weapon?
-	/// </summary>
-	public bool Charge { get => charge; }
+/// <summary>
+/// Is this a charge weapon?
+/// </summary>
+public bool Charge { get => charge; }
 
-	/// <summary>
-	/// The maximum limit to charge to.
-	/// </summary>
-	public float MaxCharge { get => maxCharge; }
+/// <summary>
+/// The maximum limit to charge to.
+/// </summary>
+public float MaxCharge { get => maxCharge; }
 ```
 
 The <summary> tags are very useful magic that let intelliSense give you some information about what the variable actually does when you're coding in another file.  If you forget to do this bit all the other programmers will be some combination of sad, mad, and confused.  As you can see in the example, you don't need to write a lot!  No stress! Just write a tiny summary, you can do it!
