@@ -65,7 +65,7 @@ Max Charge: [how much energy can this weapon hold?]
 
 __Weapon Entity (Script)__
 Has Default Effects: [Y/N, check if the weapon has any particular effects by default, which will allow you to add the effect(s) and their base levels.]
-Damage: [The base damage level for this weapon, before any effects are applied)
+Damage: [Possibly contact damage? There is some debate, and it may disappear.]
 Projectile Spawn: [The point projectiles spawn from (as a Transform).  Generally will be a child of this object.] 
 
 ![WeaponEntity config](https://cdn.discordapp.com/attachments/362621360285155328/829337644843401226/WeaponEntityConfig.PNG)
