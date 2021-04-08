@@ -121,7 +121,7 @@ public bool Charge { get => charge; }
 public float MaxCharge { get => maxCharge; }
 ```
 
-The <summary> tags are very useful magic that let intelliSense give you some information about what the variable actually does when you're coding in another file.  If you forget to do this bit all the other programmers will be some combination of sad, mad, and confused.  As you can see in the example, you don't need to write a lot!  No stress! Just write a tiny summary, you can do it!
+The `<summary>` tags are very useful magic that let intelliSense give you some information about what the variable actually does when you're coding in another file.  If you forget to do this bit all the other programmers will be some combination of sad, mad, and confused.  As you can see in the example, you don't need to write a lot!  No stress! Just write a tiny summary, you can do it!
 
 If you haven't come across the syntax for the getters before, it's an [expression-bodied member](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/statements-expressions-operators/expression-bodied-members), which is basically just a way of writing boilerplate code in a shorter, easier-to-read format.
 
