@@ -155,8 +155,6 @@ NB. This guide assumes you have already created any projectile and effect entiti
 
 ## Implemented
 
-//TODO: add pages for all weapon types & link here
-
 * [weapon_autocannon](https://github.com/Liam-Harrison/Celeritas/wiki/Weapons:-weapon_autocannon)
 * [weapon_basic_charge](https://github.com/Liam-Harrison/Celeritas/wiki/Weapons:-weapon_basic_charge)
 * [weapon_gun](https://github.com/Liam-Harrison/Celeritas/wiki/Weapons:-weapon_gun)
