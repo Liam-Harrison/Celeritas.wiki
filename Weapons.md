@@ -1,6 +1,6 @@
 ### Information
 
-[Proposed Weapons](Proposed_Weapons)
+[Proposed Weapons](Proposed-Weapons)
 
 Weapons that may or may not make it into the game.  If you have a weapon idea you think might be fun, add it here!
 
