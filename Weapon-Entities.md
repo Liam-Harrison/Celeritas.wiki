@@ -90,7 +90,7 @@ Projectile Spawn: [The point projectiles spawn from (as a Transform).  Generally
 [SerializeField, ShowIf(nameof(charge))] private float maxCharge;
 ```
 
-![The config options for charge in Unity](images/wakthroughs/charge_config.PNG)
+![The config options for charge in Unity](images/walkthroughs/charge_config.PNG)
 
 We use SerializeField rather than public variables, [as outlined in the style guide](https://github.com/Liam-Harrison/Celeritas/wiki/Programming-Conventions).  Title("Some Title") tells Unity to put a title above this variable in its config panel.  ShowIf(nameof(variablename)) tells Unity to only show this field if variablename is true (ie, the tickybox is checked).
 
