@@ -8,28 +8,23 @@ __Description:__ The standard loadout equipped on civilian and trading vessels, 
 
 ## Data (default stats)
 
-| Common | |
-| --- | --- |
-| Title | Autocanon |
+| Common |                  |
+| ------ | ---------------- |
+| Title  | Autocanon        |
 | Prefab | weapon_autocanon |
-| Size | Small |
+| Size   | Small            |
 
-| Projectile | |
-| --- | --- |
+| Projectile |                   |
+| ---------- | ----------------- |
 | Projectile | projectile_bullet |
 
-| RateOfFire | |
-| --- | --- |
-| Rate Of Fire | 10 |
+| RateOfFire   |     |
+| ------------ | --- |
+| Rate Of Fire | 10  |
 
-| Aiming | |
-| --- | --- |
-| Aims | False |
-
-
-| Charge | |
-| --- | --- |
-| Charge | False|
+| Charge |       |
+| ------ | ----- |
+| Charge | False |
 
 ## Model
 

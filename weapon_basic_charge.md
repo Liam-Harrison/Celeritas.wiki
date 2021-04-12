@@ -4,29 +4,24 @@ N/A - proof of concept weapon
 
 ## Data (default stats)
 
-| Common | |
-| --- | --- |
-| Title | Charge |
+| Common |            |
+| ------ | ---------- |
+| Title  | Charge     |
 | Prefab | weapon_gun |
-| Size | Small |
+| Size   | Small      |
 
-| Projectile | |
-| --- | --- |
+| Projectile |                   |
+| ---------- | ----------------- |
 | Projectile | projectile_bullet |
 
-| RateOfFire | |
-| --- | --- |
-| Rate Of Fire | 5 |
+| RateOfFire   |     |
+| ------------ | --- |
+| Rate Of Fire | 5   |
 
-| Aiming | |
-| --- | --- |
-| Aims | False |
-
-
-| Charge | |
-| --- | --- |
-| Charge | True |
-| Max Charge | 15 |
+| Charge     |      |
+| ---------- | ---- |
+| Charge     | True |
+| Max Charge | 15   |
 
 ## Model
 

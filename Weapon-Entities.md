@@ -42,12 +42,6 @@ __RateOfFire__
 
 Rate of Fire: [number of shots fired per second]
 
-__Aiming__
-
-Aims: [T/F - does this weapon automatically target your cursor?]
-
-Ang Per Sec: [How quickly the weapon moves to point towards your cursor, in degrees/second]
-
 __Charge__
 
 Charge: [T/F - does this weapon charge when you hold the button down, rather than fire at a given rate?]
@@ -79,7 +73,7 @@ Projectile Spawn: [The point projectiles spawn from (as a Transform).  Generally
 
 5. Checking bools in an if statement every update seems to be more efficient than coroutines when it comes to weapons - if you're not sure what you should be using, default to bools, but also Liam Harrison will know for sure which is better.
 
-![Current WeaponEntity Update method (08/04/2021)]images/walkthroughs/weaponEntity_update.PNG)
+![Current WeaponEntity Update method (08/04/2021)](images/walkthroughs/weaponEntity_update.PNG)
 
 ### How To Add New Data Fields
 
