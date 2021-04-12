@@ -7,3 +7,5 @@
 ##  In one wave, there is 30 OR 60 seconds of enemies to battle against.
 
 A timeline of the game is as follows:
+
+Will put in picture of this soon
