@@ -54,9 +54,9 @@ Max Charge: [how much energy can this weapon hold?]
 
 ![WeaponEntity config](images/walkthroughs/weaponEntityConfig.PNG)
 
-__Weapon Entity (Script)__
-Has Default Effects: [Y/N, check if the weapon has any particular effects by default, which will allow you to add the effect(s) and their base levels.]
-Damage: [Possibly contact damage? There is some debate, and it may disappear.]
+__Weapon Entity (Script)__  
+Has Default Effects: [Y/N, check if the weapon has any particular effects by default, which will allow you to add the effect(s) and their base levels.]  
+Damage: [Possibly contact damage? There is some debate, and it may disappear.]  
 Projectile Spawn: [The point projectiles spawn from (as a Transform).  Generally will be a child of this object.] 
 
 ### How To Add New Weapon Logic
