@@ -1,6 +1,7 @@
 Currently (13/4/2021) two designs are being considered for the in-combat HuD. Note that these images were primarily used to communicate and refine the layout of the HuD, so they are not highly polished.
 
-![](https://sta.sh/029ok6sfcu8v)
+
+![[images/concept_art/hud_design_1.png]]
 
 Design 1, inspired by games such as league of legends and path of exile. A result of iterations from more cluttered interfaces
 
