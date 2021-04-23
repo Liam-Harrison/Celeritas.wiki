@@ -2,8 +2,7 @@ Home Page
 * [[Celeritas|Home]]
 
 The Team
-* [[Contributors|Contributors]]
-* [[Team Roles|The team]]
+* [[Team Members|The team]]
 
 The Platform
 
