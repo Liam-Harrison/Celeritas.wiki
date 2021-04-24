@@ -11,6 +11,10 @@ here is a video showing the temporary loot pickup notification message:
 https://user-images.githubusercontent.com/19755210/115946498-e841a300-a504-11eb-8526-571b28aaf398.mp4
 
 
+
+
+
+
 Currently (13/4/2021) two designs are being considered for the in-combat HuD. Note that these images were primarily used to communicate and refine the layout of the HuD, so they are not highly polished.
 
 ![](https://cdn.discordapp.com/attachments/819755549993336874/830985634804924456/unknown.png)
