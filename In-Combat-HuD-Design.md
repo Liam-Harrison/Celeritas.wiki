@@ -7,6 +7,9 @@ Bottom left is the player's health (red) bar and shield (blue) bar.
 Bottom right is the ability bar, showing what key is to be used to activate the corresponding ability, and how many seconds it is away from cooldown.
 On all ships is a 'floating' health and shield bar, which follow the ship around to make everything's health clearer to the player.
 
+here is a video showing the temporary loot pickup notification message:
+https://user-images.githubusercontent.com/19755210/115946498-e841a300-a504-11eb-8526-571b28aaf398.mp4
+
 
 Currently (13/4/2021) two designs are being considered for the in-combat HuD. Note that these images were primarily used to communicate and refine the layout of the HuD, so they are not highly polished.
 
