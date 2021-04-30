@@ -1,12 +1,10 @@
 ## Overarching story:
 
-You work in a space repair station Celerity with your fellow crew mates. It’s been a much busier period than normal; several ships have been coming in malfunctioned with no explanation. The other space stations have been a lot quieter than usual as well. Is it just due to the busy season, or is something else going on?
+You work in a space repair station Celerity with your fellow crew mates. Space is bustling, as it should be, and you've been busier than ever. After finally getting the resources, you can finally organise the weekly payload drop with neighbouring ships. It's been a wonder why it's taken so long for them to reach out to you. Is it just due to the busy season, or could it have something to do with the increasing number of damaged ships wading around the outskirts of the galaxy?
 
 ## WORLD:
 
 The Sygnium Aurorus Star System (Sygnium colloquially) features many solar systems neighbouring each other, with their own customs and species, although due to the availability of affordable space craft, humans have begun to make their own place amongst the stars. Sygnium has turned into a more commercialised area, marking it as a quick-rising hub of trade and connection with the wider points of the universe, and will soon be the economic and tourist capital. From this galaxy, one can send anything, anywhere, and quickly travel wherever necessary or desired in minimal time.
-
-Sygnium is like the central area of Melbourne, consisting of the nearby suburbs like Richmond and Geelong, with several solar systems allowing a bustling and crowded astropolis mimicking the areas like Chinatown, Docklands, and south Melbourne.
 
 Neighbouring galaxies take a month to get to and are dangerous and taxing on smaller ships, due to unrestrained asteroid belts, black holes, supernovas, and even pirates and scavengers who lie on the outskirts of civilisation, out of reach from authorities. Therefore, a new solution was found: the ability to hop through galaxies, removing the danger of traversing the void depths of space. Sygnium, being the most promising contender with its rapid colonisation and modernity, became the first in the known universe with this technology, allowing heightened economic growth, tourism, and residency. For this reason, Sygnium is now the hotspot when one thinks of civilisation, and where every being strives to be.
 
@@ -60,7 +58,7 @@ Coming from a cold depth of space, with little to no equipment for them to be ab
 
 ![concept art: Enemy Sketches #4 by Sarah](images/concept_art/sarah/enemies_sketch4.jpg)
 
-## OCCURANCE OF EVENTS (TBC):
+## OCCURENCE OF EVENTS (TBC):
 
 As the crew finish a busy day, they comment on how they still haven’t heard back from a neighbouring station about the order they placed. As they’re talking about potentially space-hopping (going from this galaxy to the next in minimal time, costing extensive fuel) to get their supplies from another place to ensure they don’t run out, the main character is tasked with going and getting some space rock from outside to send a message to a nearby radio station to see if they have it to avoid the space-hop.
 
