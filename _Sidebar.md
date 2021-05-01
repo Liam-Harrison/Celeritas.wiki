@@ -1,5 +1,7 @@
-Home Page
+<details>
+<summary>Home</summary>
 * [[Celeritas|Home]]
+</details>
 
 <details>
 <summary>The Team</summary>
