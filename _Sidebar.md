@@ -1,6 +1,9 @@
 <details>
-<summary>Home</summary>
-* [[Celeritas|Home]]
+<summary>Celeritas</summary>
+* [[Home|Home]]
+* [[The Platform|The Platform]]
+* [[Brand Identity|Brand Identity]]
+* [[Audience|Audience]]
 </details>
 
 <details>
@@ -8,10 +11,6 @@
 * [[Team Members|The team]]  <br />
 * [[Contributors|Contributors]]  <br />
 </details>
-
-The Platform
-
-Brand Identity and Audience
 
 <details>
 <summary>The Machinery</summary>
