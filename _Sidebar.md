@@ -25,7 +25,7 @@
 * [[Modules|Modules]]  <br />
 * [[Space Station|The Space Station]]  <br />
 * [[Weapons|Weapons]]  <br />
-* [[In Combat HuD Design||Combat HUD]]  <br />
+* [[Combat HUD|In Combat HuD Design]]  <br />
 </details>
 
 <details>
