@@ -19,8 +19,10 @@ Brand Identity and Audience
 * [[Weapons|Weapons]]  <br />
 </details>
 
-The Schedule
+<details>
+<summary>The Schedule</summary>
 * [[Development Schedule|Development Schedule]]
+</details>
 
 <details>
 <summary>Programmer Documentation</summary>
