@@ -26,6 +26,7 @@
 * [[Space Station|The Space Station]]  <br />
 * [[Weapons|Weapons]]  <br />
 * [[Combat HUD|In Combat HuD Design]]  <br />
+* [[Game structure|Game Structure]]  <br />
 </details>
 
 <details>
