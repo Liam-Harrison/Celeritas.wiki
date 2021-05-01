@@ -8,7 +8,11 @@ The Team
 The Platform
 
 Brand Identity and Audience
-
+The Machinery
+* [[Hulls|Hulls]]
+* [[Modules|Modules]]
+* [[Space Station|The Space Station]]
+* [[Weapons|Weapons]]
 The Schedule
 * [[Development Schedule|Development Schedule]]
 <details>
