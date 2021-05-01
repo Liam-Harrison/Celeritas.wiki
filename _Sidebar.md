@@ -6,18 +6,15 @@ The Team
 
 The Platform
 Change 1 
-# The Tabset Section {.tabset .tabset-fade}
+<details>
+<summary>Heading</summary>
 
-## First Tab
-Here is the first tab's content.
++ markdown list 1
+    + nested list 1
+    + nested list 2
++ markdown list 2
 
-## Second Tab
-Here is the second tab's content
-The Machinery
-* [[Hulls|Hulls]]
-* [[Modules|Modules]]
-* [[Space Station|The Space Station]]
-* [[Weapons|Weapons]]
+</details>
 change 2
 Brand Identity and Audience
 
