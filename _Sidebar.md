@@ -14,6 +14,12 @@
 </details>
 
 <details>
+<summary>Narrative</summary>
+* [[Dialogue|Dialogue]]  <br />
+* [[Story Bible|Story Bible]]  <br />
+</details>
+
+<details>
 <summary>The Machinery</summary>
 * [[Hulls|Hulls]]  <br />
 * [[Modules|Modules]]  <br />
