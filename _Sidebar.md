@@ -17,4 +17,4 @@ The Schedule
 * [[Programming Conventions|Programming Conventions]]
 * [[Git Conventions|Git Conventions]]
 * [[Celeritas Framework|Celeritas Framework]]
-<details/>
+</details>
