@@ -3,6 +3,7 @@ Home Page
 
 The Team
 * [[Team Members|The team]]
+* [[Contributors|Contributors]]
 
 The Platform
 
