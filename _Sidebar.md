@@ -14,7 +14,7 @@ The Schedule
 <summary>Programmer Documentation</summary>
 * [[Git and Unity Setup|Getting Started with Git and Unity]]  <br />
 * [[Project Conventions|Project Conventions]]  <br />
-* [[Programming Conventions|Programming Conventions]]  
-* [[Git Conventions|Git Conventions]]  
-* [[Celeritas Framework|Celeritas Framework]]  
+* [[Programming Conventions|Programming Conventions]]  <br />
+* [[Git Conventions|Git Conventions]]  <br />
+* [[Celeritas Framework|Celeritas Framework]]  <br />
 </details>
