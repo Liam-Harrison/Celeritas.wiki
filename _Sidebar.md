@@ -14,8 +14,10 @@ Brand Identity and Audience
 * [[Modules|Modules]]
 * [[Space Station|The Space Station]]
 * [[Weapons|Weapons]]
+</details>
 The Schedule
 * [[Development Schedule|Development Schedule]]
+<details>
 <summary>Programmer Documentation</summary>
 * [[Git and Unity Setup|Getting Started with Git and Unity]]  <br />
 * [[Project Conventions|Project Conventions]]  <br />
