@@ -8,15 +8,18 @@ The Team
 The Platform
 
 Brand Identity and Audience
+
 <details>
 <summary>The Machinery</summary>
-* [[Hulls|Hulls]]
-* [[Modules|Modules]]
-* [[Space Station|The Space Station]]
-* [[Weapons|Weapons]]
+* [[Hulls|Hulls]]  <br />
+* [[Modules|Modules]]  <br />
+* [[Space Station|The Space Station]]  <br />
+* [[Weapons|Weapons]]  <br />
 </details>
+
 The Schedule
 * [[Development Schedule|Development Schedule]]
+
 <details>
 <summary>Programmer Documentation</summary>
 * [[Git and Unity Setup|Getting Started with Git and Unity]]  <br />
