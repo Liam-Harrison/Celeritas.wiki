@@ -1,5 +1,6 @@
+<h1>Celeritas</h1>
 <details>
-<summary>Celeritas</summary>
+<summary>Home</summary>
 * [[Home|Home]]  <br />
 * [[The Platform|The Platform]]  <br />
 * [[Brand Identity|Brand Identity]]  <br />
