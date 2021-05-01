@@ -1,9 +1,9 @@
 <details>
 <summary>Celeritas</summary>
-* [[Home|Home]]
-* [[The Platform|The Platform]]
-* [[Brand Identity|Brand Identity]]
-* [[Audience|Audience]]
+* [[Home|Home]]  <br />
+* [[The Platform|The Platform]]  <br />
+* [[Brand Identity|Brand Identity]]  <br />
+* [[Audience|Audience]]  <br />
 </details>
 
 <details>
