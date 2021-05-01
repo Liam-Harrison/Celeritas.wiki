@@ -1,9 +1,12 @@
 Home Page
 * [[Celeritas|Home]]
 
+<details>
+<summary>The Machinery</summary>
 The Team
-* [[Team Members|The team]]
-* [[Contributors|Contributors]]
+* [[Team Members|The team]]  <br />
+* [[Contributors|Contributors]]  <br />
+</details>
 
 The Platform
 
