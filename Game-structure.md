@@ -6,7 +6,7 @@
 The waves are fast, and frenzied. Waves may have certain patterns, behaviour, or could be sent forth randomly. Between each wave, there is time to craft small upgrades using materials you have brought in small supply, or from what you find in the environment. The downtime between each wave is quieter, although tense, and the player has as much time as they desire.
 
 ## In one level, there are 4 waves, and a boss wave at the very end.
-
+![Wave-structure and difficulty diagram](images/diagrams/game_structure-difficulty_v2.png)
 
 ## In one run, there are 3 levels.
 
@@ -14,7 +14,7 @@ A run is complete once a player is able to beat all the levels or they die. If a
 
 A timeline of the game is as follows:
 
-![Wave-structure and difficulty diagram](images/diagrams/game_structure-difficulty_v2.png)
+
 
 EVERY 5 SECONDS, the player will:
 -Shoot
