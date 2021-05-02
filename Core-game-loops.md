@@ -1,3 +1,5 @@
+![Game loop diagram, with images](images/diagrams/game_loops_2.png)
+
 EVERY 5 SECONDS, the player will:
 -Shoot
 -Move
