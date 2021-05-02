@@ -29,4 +29,4 @@ EVERY 30 SECONDS, the player will:
 EVERY 30 MINUTES, the player will:
 -complete one run of the game, consisting of multiple levels which in turn feature multiple waves of enemies
 
-![Diagram of every 5sec, 30sec, and 30min game loops](images/diagrams/game_loops.png width 500px)
+![Diagram of every 5sec, 30sec, and 30min game loops](images/diagrams/game_loops.png)
