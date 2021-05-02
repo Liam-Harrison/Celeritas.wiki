@@ -1,10 +1,10 @@
 # Milestone 1 (MVP) [End of Week 4]:
 
 ## Tasks: 
-* Create and upload base unity project to git.
-* Code basic inertial movement system.
-* Concept art for enemies, arena, menu screens, space station, weapons and ships.
-* Map controls to chosen control method (Gamepad?)
+* Create and upload base unity project to git. (Done)
+* Code basic inertial movement system. (Done)
+* Concept art for enemies, arena, menu screens, space station, weapons and ships. (Done)
+* Map controls to chosen control method (Done, Keyboard + mouse)
 
 ## Deliverable Summary:
 * Movement System, implement a movement mesh and key-control system on basic primitives.
@@ -17,13 +17,13 @@ Unity, Github, Asset Forge.
 # Milestone 2 (In Final Development) [End of Week 5]:
 
 ## Tasks: 
-* Basic menu screen for starting a ‘run’.
-* First version of the projectile system.
-* Model and import at least 1 complete ship hull.
-* Implement at least 1 final draft basic weapon that fires (from player ship) - modelling + programming.
-* Implement at least 1 final draft basic enemy, with basic pathing and AI.
-* Implement a final draft control scheme for movement and weapons fire.
-* Screen wrapping ship movement implemented.
+* Basic menu screen for starting a ‘run’. (Done)
+* First version of the projectile system. (Done)
+* Model and import at least 1 complete ship hull. (Done)
+* Implement at least 1 final draft basic weapon that fires (from player ship) - modelling + programming. (Done)
+* Implement at least 1 final draft basic enemy, with basic pathing and AI. (Done)
+* Implement a final draft control scheme for movement and weapons fire.(Done)
+* Screen wrapping ship movement implemented. (Feature cut)
 
 Deliverable Summary:
 * A single wave with functional combat using the most basic enemy and ship, with no upgrades.
@@ -36,12 +36,12 @@ Unity, Github, Asset Forge, Blender, Photoshop.
 # Milestone 3 (Playable Alpha) [End of Week 7]:
 
 ## Tasks: 
-* Space station modelled and visited at the end of each run, dialog, shop, but no modules.
-* At Least 3 hulls implemented Corvette(Small)/Destroyer(Medium)/Battleship(Large).
-* At Least 1 boss and 5 enemy types implemented, incrementing a currency when destroyed.
-* Atleast 5 ship modules implemented and installable, just basic variable increasing ones.
-* Character now to be capable of taking damage, with a failure state life-pod animation.
-* 3 weapon types implemented.
+* Space station modelled and visited at the end of each run, dialog, shop, but no modules. (Revised to milestone 4)
+* At Least 3 hulls implemented Corvette(Small)/Destroyer(Medium)/Battleship(Large). (Revised to milestone 4)
+* At Least 1 boss and 5 enemy types implemented, incrementing a currency when destroyed. (Partially complete, more enemy types need to be implemented)
+* Atleast 5 ship modules implemented and installable, just basic variable increasing ones. (Done)
+* Character now to be capable of taking damage, with a failure state life-pod animation. (Partially complete, no death animation)
+* 3 weapon types implemented. (2 done, more to come)
 
 ## Deliverable Summary:
 * All aspects of vertical slice implemented.
@@ -53,11 +53,11 @@ Unity, Github, Asset Forge, Blender, Photoshop.
 # Milestone 4 (Full Alpha) [End of Week 12]:
 
 ## Tasks: 
-* Create small/medium/large space station for differing hull size upgrades.
-* Implement a range of differing ship hulls ~15.
-* Implement a range of boss-modules ~15.
-* Implement all basic modules (As many as makes sense).
-* Implement zoom-on-ship mechanic for buying upgrades between waves.
+* Create small/medium/large space station for differing hull size upgrades. (Feature pushed to milestone 5)
+* Implement a range of differing ship hulls ~15. (Revised to at least 6, more to be implemented if time permits)
+* Implement a range of boss-modules ~15. (Revised to at least 3, more to be implemented if time permits)
+* Implement all basic modules. (Programmers will be tasked with implementing as many modules as possible.)
+* Implement zoom-on-ship mechanic for buying upgrades between waves. (Done)
 * Large number of non-boss enemy types (~10).
 * All bosses that will be implemented.
 
