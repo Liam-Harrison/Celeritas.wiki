@@ -1,5 +1,3 @@
-### This page is a work in progress, please add to it before the submission date of our design documentation (2/05/2021) and remove this message.
-
 # How does the Space Station work?
 The space station acts as home base for players and as a source of long-term progression. The space station is also the centre of the narrative loop, it is this station that allows the player to survive having their ship destroyed, to deploy ever larger ships to complete their missions and to have the support they need to complete their runs.
 
