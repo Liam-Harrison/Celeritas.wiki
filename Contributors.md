@@ -11,7 +11,9 @@ Lead Artist: Lachlan Becirovic
 
 Programmer, Artist: Sarah van den Bovenkamp
 
-Programmer, Minon: T Russell
+Programmer, Minion: T Russell
 
-Composer, Judd
+Composer: Judd Harley
+
+VOLUNTEER artist: Monique
 ```
