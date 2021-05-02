@@ -4,7 +4,6 @@
 ## In one wave, there is 30 OR 60 seconds of enemies to battle against.
 
 The waves are fast, and frenzied. Waves may have certain patterns, behaviour, or could be sent forth randomly. Between each wave, there is time to craft small upgrades using materials you have brought in small supply, or from what you find in the environment. The downtime between each wave is quieter, although tense, and the player has as much time as they desire.
-![Game loop diagram, with images](images/diagrams/game_loops_2.png)
 
 ## In one level, there are 4 waves, and a boss wave at the very end.
 
