@@ -14,6 +14,9 @@ A run is complete once a player is able to beat all the levels or they die. If a
 
 
 
+
+
+
 Below is our gameplay broken up into what a player does in three tiers of time loops
 
 EVERY 5 SECONDS, the player will:
