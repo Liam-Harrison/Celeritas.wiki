@@ -12,10 +12,9 @@ The waves are fast, and frenzied. Waves may have certain patterns, behaviour, or
 
 A run is complete once a player is able to beat all the levels or they die. If a run is complete, the ending scene will play and then the title screen will appear again. A new run can be started from here and anything unlocked in the previous run will now be available.
 
-
-
-
-
+<br />
+<br />
+<br />
 
 Below is our gameplay broken up into what a player does in three tiers of time loops
 
