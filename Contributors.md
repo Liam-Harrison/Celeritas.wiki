@@ -7,7 +7,7 @@ Producer, Mechanics Designer: Liam Moore
 
 Lead Programmer: Liam Harrison
 
-Lead Artist: Lachlan Ber
+Lead Artist: Lachlan Becirovic
 
 Programmer, Artist: Sarah van den Bovenkamp
 
