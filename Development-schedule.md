@@ -59,7 +59,15 @@ Unity, Github, Asset Forge, Blender, Photoshop.
 * Implement all basic modules. (Programmers will be tasked with implementing as many modules as possible.)
 * Implement zoom-on-ship mechanic for buying upgrades between waves. (Done)
 * Large number of non-boss enemy types (~10).
-* All bosses that will be implemented.
+* All bosses that will be implemented. (Placeholder only)
+* Create UI functionality
+* Implement space station skeleton
+* Implement Asteroid Mining
+* Prototype A Conversation ("Oh no you died! Welcome back to the station")
+* Player death animation and escape pod
+* Player speed, damage and handling balancing
+* Save System
+* Basic module shop (Station)
 
 ## Deliverable Summary:
 * All waves fully implemented, including all bosses.
