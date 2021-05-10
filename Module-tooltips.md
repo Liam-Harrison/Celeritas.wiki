@@ -1,46 +1,46 @@
 ## BASIC MODULES
 
 FIRE RATE
-NAME:
-Increases fire rate.
+> NAME:
+> Increases fire rate.
 
 SHIP REPAIR SPEED
-NAME: Regenerative hull
-Ship hull will constantly, but slowly, regenerate.
+> NAME: Regenerative hull
+> Ship hull will constantly, but slowly, regenerate.
 
 SHIP SHIELD STRENGTH
-NAME:
-Increases shield strength by 50%.
+> NAME:
+> Increases shield strength by 50%.
 
 DEFLECTIVE PLATING
-NAME:
-Decreases damage taken by hull by 15%.
+> NAME:
+> Decreases damage taken by hull by 15%.
 
 SHIP HULL STRENGTH
-NAME:
-Increases hull strength by 33%.
+> NAME:
+> Increases hull strength by 33%.
 
 WEAPON PROJECTILE COUNT (ARC)
-NAME:
-Increases fire rate, with added projectiles being fired off-centre.
+> NAME:
+> Increases fire rate, with added projectiles being fired off-centre.
 
 WEAPON PROJECTILE COUNT (VOLLEY)
-NAME:
-Increases fire rate, with added projectiles being fired to the side of the ship.
+> NAME:
+> Increases fire rate, with added projectiles being fired to the side of the ship.
 
 SHIP SPEED
-NAME:
-Increases speed and acceleration by 50%.
+> NAME:
+> Increases speed and acceleration by 50%.
 
 ## BOSS MODULES
 
 ERRATIC PROJECTILES
-NAME: 
-Increased kinetic energy causes projectiles to follow zig-zag patterns, and increased speed and range.
+> NAME: 
+> Increased kinetic energy causes projectiles to follow zig-zag patterns, and increased speed and range.
 
 RETURNING PROJECTILES
-NAME:
-Projectiles will return to fired location upon contact with targets or end of range is reached.
+> NAME:
+> Projectiles will return to fired location upon contact with targets or end of range is reached.
 
 ## CUSTOM MODULES
 
