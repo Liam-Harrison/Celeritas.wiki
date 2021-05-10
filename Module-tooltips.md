@@ -45,43 +45,42 @@ Projectiles will return to fired location upon contact with targets or end of ra
 ## CUSTOM MODULES
 
 CONTAINMENT MODULE
-NAME:
-Damage increases for every second of not firing.
+> NAME:
+> Damage increases for every second of not firing.
 
 ENERGY CONVALESCENCE DRIVE
-NAME:
-Damage increases with range travelled.
+> NAME:
+> Damage increases with range travelled.
 
 PROJECTILE COMPRESSOR
-NAME:
-Compressed energy is conserved for optimal effect. Reduces max projectiles to 1, while damage and size is set to max potential.
+> NAME:
+> Compressed energy is conserved for optimal effect. Reduces max projectiles to 1, while damage and size is set to max potential.
 
 SHIELD KINETIC DIVERTER
-NAME:
-?????????????????
+> NAME:
+> ?????????????????
 
 EXTRADIMENSIONAL STORAGE UNIT
-NAME:
-Utilises top-of-the-range dimension technology, increasing the amount of space available for upgrades.
+> NAME:
+> Utilises top-of-the-range dimension technology, increasing the amount of space available for upgrades.
 
 MASS COMPRESSION UNIT
-NAME:
-Defensive and weighted fittings, used to traverse asteroid planes in early explorations, increase ship mass, allowing ramming damage.
+> NAME:
+> Defensive and weighted fittings, used to traverse asteroid planes in early explorations, increase ship mass, allowing ramming damage.
 
 LOCK ON
-NAME:
-Lock on to a target, dealing extra damage. Similar to standard lock on tech, but this is somehow unfamiliarly improved.
+> NAME:
+> Lock on to a target, dealing extra damage. Similar to standard lock on tech, but this is somehow unfamiliarly improved.
 
 COLLATERAL DAMAGE
-NAME:
-Standard domestic projectile settings are forcefully switched off, maximising damage output. Projectiles will now damage origin ship.
+> NAME:
+> Standard domestic projectile settings are forcefully switched off, maximising damage output. Projectiles will now damage origin ship.
 
 KNOCKBACK
-NAME:
-Atomic structure of projectiles is altered, creating a harder structure that pushes objects back further.
+> NAME:
+> Atomic structure of projectiles is altered, creating a harder structure that pushes objects back further.
 
 MINE CONVERTER
-
-NAME:
-CLASSIFIED, NOT FOR PUBLIC USE. Projectiles are replaced with rear-placed mines, which activate upon close-range detection or after a set time.
+> NAME:
+> CLASSIFIED, NOT FOR PUBLIC USE. Projectiles are replaced with rear-placed mines, which activate upon close-range detection or after a set time.
 
