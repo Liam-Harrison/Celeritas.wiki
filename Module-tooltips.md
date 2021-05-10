@@ -81,6 +81,7 @@ NAME:
 Atomic structure of projectiles is altered, creating a harder structure that pushes objects back further.
 
 MINE CONVERTER
+
 NAME:
 CLASSIFIED, NOT FOR PUBLIC USE. Projectiles are replaced with rear-placed mines, which activate upon close-range detection or after a set time.
 
