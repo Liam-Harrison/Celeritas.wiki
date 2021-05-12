@@ -1,13 +1,13 @@
 **Scene:** Scenes/RunStart  
 **Scripts:** Scripts/UI/RunStartUI/ShipSelection.cs
 
-#### KNOWN BUGS (last updated 12/05/2021)
+### KNOWN BUGS (last updated 12/05/2021)
 
 Ship rotates once instantiated.
 
 Weapons do not show up on ship model, though they are added as modules
 
-#### TODO
+### TODO
 
 - Implement blueprint system 
   
@@ -37,7 +37,7 @@ Weapons do not show up on ship model, though they are added as modules
   
   - Prereq: save system
 
-#### Public Variables
+### Public Variables
 
 !important: There are apparently two types of TextMeshPro objects.  As this is a UI context, it uses TextMeshProUGUI, which you create via UI/Text - TextMeshPro, rather than 3D Object/Text - TextMeshPro
 
@@ -59,7 +59,7 @@ Weapons do not show up on ship model, though they are added as modules
 - Ship Desc Txt (TextMeshProUGUI) 
   - Text box for the ship description
 
-#### Code Walkthrough
+### Code Walkthrough
 
 ##### Possibly Weird Design Choice: PseudoIterators
 
