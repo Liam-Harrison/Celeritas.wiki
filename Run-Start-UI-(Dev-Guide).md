@@ -26,7 +26,7 @@ Weapons do not show up on ship model, though they are added as modules
 
 ### Public Variables
 
-!important: There are apparently two types of TextMeshPro objects.  As this is a UI context, it uses TextMeshProUGUI, which you create via UI/Text - TextMeshPro, rather than 3D Object/Text - TextMeshPro
+**!important:** There are apparently two types of TextMeshPro objects.  As this is a UI context, it uses TextMeshProUGUI, which you create via UI/Text - TextMeshPro, rather than 3D Object/Text - TextMeshPro
 
 - ShipSpawn (gameobject) 
   - Location you want the ship to spawn onscreen. 
