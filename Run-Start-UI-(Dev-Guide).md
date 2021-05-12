@@ -73,13 +73,13 @@ C#'s List<T> classes apparently don't do iterators (at least by default?), and i
 
 Makes sure that the EntityDataManager has loaded everything before it runs any more code.  Will not be needed in the final version, as all the managers etc. will be instantiated before this scene, but required at the moment.
 
-Code then:
-    - Destroys placeholder ship 
-    - Instantiates all player ships at ShipSpawn, and keeps them to refer to later 
-    - Sets the ShipPseudoIterator 
-    - Grabs all the weapon data and keeps it to refer to later 
-      - Sets the WeaponPseudoIterator
-      - Sets the active ship and weapon.
+Code then: 
+- Destroys placeholder ship 
+- Instantiates all player ships at ShipSpawn, and keeps them to refer to later 
+- Sets the ShipPseudoIterator 
+- Grabs all the weapon data and keeps it to refer to later 
+- Sets the WeaponPseudoIterator
+- Sets the active ship and weapon.
 
 ##### private void SetActiveWeapon()
 
