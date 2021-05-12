@@ -9,33 +9,20 @@ Weapons do not show up on ship model, though they are added as modules
 
 ### TODO
 
-- Implement blueprint system 
-  
-  - Prereq: custom modules must exist
-
-- Implement ship data display 
-  
+- Implement blueprint system
+    - Prereq: custom modules must exist 
+- Implement ship data display   
   - Prereq: must have some idea of scale for each stat
-
 - Implement better ship sorting 
-  
   - Prereq: multiple ships must exist
-
 - Locked/unlocked system 
-  
   - Prereq: save system
-
-- Button: Continue/Confirm/something, sends player to actual game 
-  
-  - Prereq: save system
-
-- Nicer graphics 
-  
-  - Priority: LOW
-
-- Loading from last selected choices 
-  
-  - Prereq: save system
+- Button: Continue/Confirm/something, sends player to actual game   
+  - Prereq: save system 
+- Nicer graphics   
+  - Priority: LOW 
+- Loading from last selected choices   
+  - Prereq: save system 
 
 ### Public Variables
 
