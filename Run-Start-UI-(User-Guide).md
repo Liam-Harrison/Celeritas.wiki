@@ -1,4 +1,4 @@
-[image - live ui w/ numbers]
+![Screenshot of the run start UI, with labels](images/walkthroughs/runstartui_diagram-for-user-wiki.png)
 
 1. Hull  
     a. Ship class (size).  
@@ -8,7 +8,8 @@
     e. Ship description  
     f. Ship preview  
     g. Ship stats    
-      - more about stats here once they're live
+   
+   - more about stats here once they're live
 
 2. Weapon  
     Weapon should also be visible on the ship preview (1f). **Not currently implemented**  
@@ -17,4 +18,5 @@
     c. Weapon description 
 
 3. Blueprints  
-    - update when implemented!
+   
+   - update when implemented!
