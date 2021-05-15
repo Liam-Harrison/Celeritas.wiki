@@ -58,14 +58,8 @@ Coming from a cold depth of space, with little to no equipment for them to be ab
 
 ![concept art: Enemy Sketches #4 by Sarah](images/concept_art/sarah/enemies_sketch4.jpg)
 
-## OCCURENCE OF EVENTS (TBC):
-
-As the crew finish a busy day, they comment on how they still haven’t heard back from a neighbouring station about the order they placed. As they’re talking about potentially space-hopping (going from this galaxy to the next in minimal time, costing extensive fuel) to get their supplies from another place to ensure they don’t run out, the main character is tasked with going and getting some space rock from outside to send a message to a nearby radio station to see if they have it to avoid the space-hop.
-
-The main character flies a short distance out to get some spare space rock in an asteroid field, and in doing so, sees a ship in the distance that they pays no mind to, but notes that it is looking very broken and damaged. However, as soon as it sees them, it begins flying towards them aggressively and weakly shooting, and in defence MAIN CHARACTER shoots it down, passing it off as a stray pirate or criminal. They pass it off, but is a little on edge after the close encounter, going back to the ship with just enough resources to send a message.
-
-After returning back, they use the fetched resources to receive a message on the airwaves, and hear screams of panic and pleas for help from a space repair ship not too far away. They listen in horror as an explosion is heard before the line goes dead. Suddenly, a loud bang is heard on their own ship, as they have been attacked as well. Main hops to action, rushing out in a fighter ship to defend against the opposing forces. As they defend, [Main] sees some sort of being they've never seen before at the helm of one of the attacking ships. The engines are damaged, but they are able to destroy all attacking ships while the main station flies away to safety, heading to a neighbouring space station to seek safety and assess the damage of the ship.
-
-Upon arriving, to their horror, they see that the neighbouring station has been utterly destroyed, with only the main husk of the ship still intact. The crew decides to go and scavenge for parts or, with lesser hope, survivors, but soon after their arrival onto the station, the radar picks up incoming activity. [Main] notices the ships look familiar, with parts being from the same manufacturer as their own ship. Upon destroying them, they sometimes manage to pick up bits that they can use to repair their own ship. At the end of each fleet, a boss comes to solve the issue once and for all, but they are quickly disposed of. Their ships, being top of the line, drop rare and exclusive modules - parts with various properties to enhance the ship - which can be installed onto the ships.
-
-After hopping to various stations, working their way closer to the more upmarket areas, the ships patrolling them are more powerful, as the enemies steal from and take over more advanced stations and ships. After finally locating their brother’s destroyed station, he is nowhere to be found, but a close item of his is. [Main] has no choice but to assume he is dead, and the crew decide the only choice is to go to the main central station, hoping to find help, or to find the necessary parts to escape the galaxy. Once there, they see that the enemies are trying to spread all across the universe, trying to take it over once and for all, and the crew are attacked again, although manage to fight them off. With the entire alien opposition gone, they fix their ship, and decide to head to the next galaxy, to find help or just to escape this now void galaxy.
+UPON DEATH:
+The character will either
+* get in an escape pod as the ship explodes
+* materialise due to having a backup of themselves saved on the main space station
+* have a clone appear
