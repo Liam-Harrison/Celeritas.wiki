@@ -23,7 +23,10 @@ Right click. Create > Celeritas > New Module. You should create some data that l
 Awesome. Pick a name. We will be making a Gravity Geyser for this tutorial, but call it whatever your Module should be called. Give it a title and short description too.
 If you click on the 'Icon' and 'Background' sections, you'll be able to pick a border and icon for your Module with some of the filler ones we currently have. Or you could use your own of course! (you need to hover over the square, and click the 'select' button that shows up)
 
-Great! Next, we want to add our System to the Module. Do that by clicking that little tick box, 'Has Default Ship Effects'. 
+Also, pick a prefab for your System by clicking the circle-with-dot under 'prefab'. If you're looking for something in the project, I like to click on 'assets' rather than 'scene', and search for 'module_'. For this tutorial, I'm just going to re-use the module_scrap prefab:
+![image](https://user-images.githubusercontent.com/19755210/118825615-2bbde000-b8fe-11eb-853f-838d3de2d626.png)
+
+Next, we want to add our System to the Module. Do that by clicking that little tick box, 'Has Default Ship Effects'. 
 This should open up a little menu with a '+'. Click that too:
 ![image](https://user-images.githubusercontent.com/19755210/118824509-3fb51200-b8fd-11eb-99f0-c90f1a3416bd.png)
 
@@ -38,4 +41,13 @@ Next, you can choose what shape you want your Module to be. Under Module Layout,
 ![image](https://user-images.githubusercontent.com/19755210/118825063-b6520f80-b8fd-11eb-9282-a844192a6479.png)
 
 
+Now our system data is all good! But how do we test it?
+Well as of (19/5), we are gonna put it straight into the player's inventory, so when you play the game you can test placing it, and then seeing what effect it has!
 
+Navigate to Prefabs > Ships > Player Ships
+![image](https://user-images.githubusercontent.com/19755210/118825817-5c057e80-b8fe-11eb-9438-6a8b0c92af24.png)
+Click on the player_medium_ship.
+Scroll down to its Inventory:
+![image](https://user-images.githubusercontent.com/19755210/118826071-848d7880-b8fe-11eb-9d61-80ada8b290d9.png)
+
+Hover your mouse over a free slot, and click on the 'select' button that appears.
