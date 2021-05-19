@@ -12,7 +12,10 @@ In the image above, Modules are what's in the player's inventory and on the ship
 
 In other words, to create a Module, we need to create the logic for its behaviour. This is called a System. A module's effects can be caused by many modules, or just one.
 
+***
+
 ## How to create a System
+### Creating the code for your System
 
 System c# code is contained in Scripts > Systems
 
@@ -37,10 +40,61 @@ You might notice that the structure for the event is like this:
 'level' refers to the level of the Module that contains your System. The module should get stronger as it levels up.
 Entity is the entity that the System is acting on. If your target is a ship, it'll be a ship (you'll need to cast it though, of course)
 
-System code should be generalised. For example, the GravityWell.cs System logic allows for 2 different types of System data; one that causes enemy ships to be pulled towards the player, and one that causes enemy ships to be pushed away from the player. This is done by 
+
+Note, you'll be making Data for your system. This means you'll probably want to make a few variations of it. For example, if the Force Multiplier of the Gravity Well is positive, it will pull enemies towards the player, whereas if it is negative, it will push them away -- this forms two different modules, the gravity well, and the gravity geyser.
+
+So you should be making some of the variables of your System [SerializeField] s.
+To summarise all of this, here is a simple example of some system code:
+
+`[CreateAssetMenu(fileName = "New Weapon Rate Of Fire Modifier", menuName = "Celeritas/Modifiers/Weapon Rate Of Fire")]
+public class WeaponRateOfFire : ModifierSystem, IEntityEffectAdded, IEntityEffectRemoved
+{
+	[SerializeField, Title("Rate Of Fire Percentage (0.5 would add 50%)")]
+	private float percentage;
+
+	[SerializeField, Title("Extra Percentage to add per level")]
+	private float percentageExtraPerLevel;
+	public override bool Stacks => false;
+
+	public override SystemTargets Targets => SystemTargets.Weapon;
+
+	public void OnEntityEffectAdded(Entity entity, ushort level)
+	{
+		WeaponEntity weapon = (WeaponEntity)entity;
+		float totalPercent = percentage + (level * percentageExtraPerLevel);
+		float amountToAdd = totalPercent * weapon.RateOfFire;
+		weapon.RateOfFire += (uint)(amountToAdd);
+	}
+
+	public void OnEntityEffectRemoved(Entity entity, ushort level)
+	{
+		WeaponEntity weapon = (WeaponEntity)entity;
+		float totalPercent = percentage + (level * percentageExtraPerLevel);
+		float amountToSubtract = totalPercent * weapon.RateOfFire;
+		weapon.RateOfFire -= (uint)(amountToSubtract);
+	}
+}`
 
 
-## How to put your System into a Module
+### Creating the data for your System
+
+System Data is stored under GameData>Systems
+
+![image](https://user-images.githubusercontent.com/19755210/118831222-f1a30d00-b902-11eb-9851-84d5f3a32c36.png)
+
+Because of the CreateAssetFileMenu code you put into your system, it's relatively easy to make data for it. Simply: 
+
+right click > Celeritas > Modifiers > -whatever name you gave your modifier-
+
+Then modify its properties as you see fit.
+
+![image](https://user-images.githubusercontent.com/19755210/118831610-3fb81080-b903-11eb-8416-5525e84ebcc0.png)
+
+
+***
+
+
+## How to put your System Data into a Module
 
 System Data are stored in GameData>Systems:
 
