@@ -51,3 +51,10 @@ Scroll down to its Inventory:
 ![image](https://user-images.githubusercontent.com/19755210/118826071-848d7880-b8fe-11eb-9d61-80ada8b290d9.png)
 
 Hover your mouse over a free slot, and click on the 'select' button that appears.
+Click on the Module that you've created to select it, and it'll be put into the player's inventory.
+
+![image](https://user-images.githubusercontent.com/19755210/118826424-d46c3f80-b8fe-11eb-82c6-766ba589fd9b.png)
+
+![image](https://user-images.githubusercontent.com/19755210/118826506-e3eb8880-b8fe-11eb-9821-aeb365a29db7.png)
+
+Now all you need to do is save and run the game, and when you press tab to go into building mode, your module will appear for you to place and test!
