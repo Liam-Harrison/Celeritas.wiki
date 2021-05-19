@@ -185,8 +185,8 @@ One-line: Less a ship and more an enormous hunk of metal rocketed through space 
 * Base Health: 900
 * Base Shields: 250
 
-### Dromaius Class Titanship
-One-line: This behemoth of a vessel is the largest ship that the station could possibly support, you’re slow, unyielding and unshielded, but hell have no wrath like your guns.
+### Dromaius Class Dreadnought
+One-line: This behemoth of a vessel is the largest ship that the station could possibly support; you’re slow, unyielding and unshielded, but hell have no wrath like your guns.
 * Module Slots: 30
 * Weapons: 6
 * Speed: 75
