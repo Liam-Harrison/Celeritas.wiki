@@ -1,14 +1,16 @@
 Note: to run the game now, you must click Celeritas > Load Main Menu Scenes first.
 
 There will be three sections in this document:
-- creating code for your System
-- creating data for your System
-- creating a Module that contains your System Data
+- creating code for your Modifier System
+- creating data for your Modifier System
+- creating a Module that contains your Modifier System Data
 
 ### What is a System?
 A system is something that modifies the way an entity behaves. It might give a ship extra health, a projectile extra damage, or in this case, pull enemy ships towards whatever entity its attached to:
 
 ![image](https://user-images.githubusercontent.com/19755210/118823152-1942a700-b8fc-11eb-89eb-9eb4319e9dac.png)
+
+The full name for a System is 'Modifier System'. Effects are made up of Modifier Systems.
 
 ### What is a Module?
 A module is an in-game object. They are what you install onto your ship to get cool effects. They are what the player physically sees when they enter that neato build menu:
