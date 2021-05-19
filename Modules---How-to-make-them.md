@@ -7,6 +7,7 @@ A system is something that modifies the way an entity behaves. It might give a s
 What is a Module?
 A module is an in-game object. They are what you install onto your ship to get cool effects. They are what the player physically sees when they enter that neato build menu:
 ![image](https://user-images.githubusercontent.com/19755210/118823404-4ee79000-b8fc-11eb-8635-d3b1b6760a33.png)
+
 In the image above, Modules are what's in the player's inventory and on the ship. When the player equips a Module to their ship, it will apply one or more Systems onto their ship, making cool things happen.
 
 
