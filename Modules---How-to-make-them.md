@@ -1,3 +1,5 @@
+Note: to run the game now, you must click Celeritas > Load Main Menu Scenes first.
+
 
 
 ## How to put your System into a Module
@@ -58,3 +60,6 @@ Click on the Module that you've created to select it, and it'll be put into the 
 ![image](https://user-images.githubusercontent.com/19755210/118826506-e3eb8880-b8fe-11eb-9821-aeb365a29db7.png)
 
 Now all you need to do is save and run the game, and when you press tab to go into building mode, your module will appear for you to place and test!
+
+![image](https://user-images.githubusercontent.com/19755210/118826872-3331b900-b8ff-11eb-8a34-e5df20c279ab.png)
+
