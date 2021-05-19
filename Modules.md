@@ -1,5 +1,7 @@
 ### This page contains documentation on a system that is a significant work in progress. Please make sure to discuss with other team members prior to implementing these features.
 
+[How to make Modules](https://github.com/Liam-Harrison/Celeritas/wiki/Modules---How-to-make-them)
+
 # How do modules work?
 Modules are powerful upgrades to your ship that can be placed tetris-style into module slots on your ship. They range in size from 1x1 (Basic Modules) to 1x2 (Custom Modules) and finally 1x4 or 2x2 (Boss Modules). Modules can be unlocked in a variety of ways, with basic modules starting unlocked and can be purchased with scrap at any time, custom modules being unlocked between rounds at the space station shop and boss modules randomly dropping from bosses. 
 
