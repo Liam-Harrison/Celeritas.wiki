@@ -31,9 +31,11 @@ Also, pick a prefab for your System by clicking the circle-with-dot under 'prefa
 
 Next, we want to add our System to the Module. Do that by clicking that little tick box, 'Has Default Ship Effects'. 
 This should open up a little menu with a '+'. Click that too:
+
 ![image](https://user-images.githubusercontent.com/19755210/118824509-3fb51200-b8fd-11eb-99f0-c90f1a3416bd.png)
 
 You should see a screen like the one below. Click the little circle-with-a-dot-in-it icon to choose the system data you've made:
+
 ![image](https://user-images.githubusercontent.com/19755210/118824763-725f0a80-b8fd-11eb-984d-0a8516c74ae9.png)
 
 If you want to add multiple systems, just click the plus button again, and repeat the same steps.
@@ -48,10 +50,12 @@ Now our system data is all good! But how do we test it?
 Well as of (19/5), we are gonna put it straight into the player's inventory, so when you play the game you can test placing it, and then seeing what effect it has!
 
 Navigate to Prefabs > Ships > Player Ships
+
 ![image](https://user-images.githubusercontent.com/19755210/118825817-5c057e80-b8fe-11eb-9438-6a8b0c92af24.png)
 
 Click on the player_medium_ship.
 Scroll down to its Inventory:
+
 ![image](https://user-images.githubusercontent.com/19755210/118826071-848d7880-b8fe-11eb-9d61-80ada8b290d9.png)
 
 Hover your mouse over a free slot, and click on the 'select' button that appears.
