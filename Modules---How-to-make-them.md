@@ -22,6 +22,7 @@ Ok, So now you've got your System all set up, how do you turn it into a Module t
 Navigate to GameData>Modules
 Right click. Create > Celeritas > New Module. You should create some data that looks like this:
 ![image](https://user-images.githubusercontent.com/19755210/118823857-abe34600-b8fc-11eb-8d42-c36a34bbf9de.png)
+
 Awesome. Pick a name. We will be making a Gravity Geyser for this tutorial, but call it whatever your Module should be called. Give it a title and short description too.
 If you click on the 'Icon' and 'Background' sections, you'll be able to pick a border and icon for your Module with some of the filler ones we currently have. Or you could use your own of course! (you need to hover over the square, and click the 'select' button that shows up)
 
@@ -48,6 +49,7 @@ Well as of (19/5), we are gonna put it straight into the player's inventory, so 
 
 Navigate to Prefabs > Ships > Player Ships
 ![image](https://user-images.githubusercontent.com/19755210/118825817-5c057e80-b8fe-11eb-9438-6a8b0c92af24.png)
+
 Click on the player_medium_ship.
 Scroll down to its Inventory:
 ![image](https://user-images.githubusercontent.com/19755210/118826071-848d7880-b8fe-11eb-9d61-80ada8b290d9.png)
