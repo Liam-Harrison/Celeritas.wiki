@@ -1,5 +1,10 @@
 Note: to run the game now, you must click Celeritas > Load Main Menu Scenes first.
 
+There will be three sections in this document:
+- creating code for your System
+- creating data for your System
+- creating a Module that contains your System Data
+
 ### What is a System?
 A system is something that modifies the way an entity behaves. It might give a ship extra health, a projectile extra damage, or in this case, pull enemy ships towards whatever entity its attached to:
 
