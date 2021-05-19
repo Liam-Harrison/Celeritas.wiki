@@ -3,6 +3,7 @@
 ## How to put your System into a Module
 
 Systems are stored in GameData>Systems:
+
 ![image](https://user-images.githubusercontent.com/19755210/118822813-d08aee00-b8fb-11eb-98bc-b75ac4ca25e4.png)
 
 What is a System?
@@ -13,4 +14,28 @@ What is a Module?
 A module is an in-game object. They are what you install onto your ship to get cool effects. They are what the player physically sees when they enter that neato build menu:
 ![image](https://user-images.githubusercontent.com/19755210/118823404-4ee79000-b8fc-11eb-8635-d3b1b6760a33.png)
 In the image above, Modules are what's in the player's inventory and on the ship. When the player equips a Module to their ship, it will apply one or more Systems onto their ship, making cool things happen.
+
+Ok, So now you've got your System all set up, how do you turn it into a Module the player can place on their ship?
+
+Navigate to GameData>Modules
+Right click. Create > Celeritas > New Module. You should create some data that looks like this:
+![image](https://user-images.githubusercontent.com/19755210/118823857-abe34600-b8fc-11eb-8d42-c36a34bbf9de.png)
+Awesome. Pick a name. We will be making a Gravity Geyser for this tutorial, but call it whatever your Module should be called. Give it a title and short description too.
+If you click on the 'Icon' and 'Background' sections, you'll be able to pick a border and icon for your Module with some of the filler ones we currently have. Or you could use your own of course! (you need to hover over the square, and click the 'select' button that shows up)
+
+Great! Next, we want to add our System to the Module. Do that by clicking that little tick box, 'Has Default Ship Effects'. 
+This should open up a little menu with a '+'. Click that too:
+![image](https://user-images.githubusercontent.com/19755210/118824509-3fb51200-b8fd-11eb-99f0-c90f1a3416bd.png)
+
+You should see a screen like the one below. Click the little circle-with-a-dot-in-it icon to choose the system data you've made:
+![image](https://user-images.githubusercontent.com/19755210/118824763-725f0a80-b8fd-11eb-984d-0a8516c74ae9.png)
+
+If you want to add multiple systems, just click the plus button again, and repeat the same steps.
+
+
+Next, you can choose what shape you want your Module to be. Under Module Layout, click on the squares to toggle them on and off, to make whatever shape you want in the 3x3 grid. Here's what it should look like when it's done:
+
+![image](https://user-images.githubusercontent.com/19755210/118825063-b6520f80-b8fd-11eb-9282-a844192a6479.png)
+
+
 
