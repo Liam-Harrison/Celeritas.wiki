@@ -138,14 +138,14 @@ One-line: This powerful destroyer is slow, but can match some battleships in a s
 * Base Shields: 400
 
 *statistic numbers provided here for things like speed are relative, and do not necessarily correspond to in-engine values.
-# Battleship Hulls
-## What is a ‘Battleship’?
-In conventional ship combat a Battleship was eventually considered so expensive, obvious and slow that they were made obsolete. These ships were true monsters of war that could out range, punch and tank any other ship in the sea. Unfortunately aircraft and long ranged missiles were a glaring vulnerability to this kind of ship and losing even one was a devastating cost to a nation.
+# Dreadnought Hulls
+## What is a ‘Dreadnought’?
+In conventional ship combat a Dreadnought was eventually considered so expensive, obvious and slow that they were made obsolete. These ships were true monsters of war that could out range, punch and tank any other ship in the sea. Unfortunately aircraft and long ranged missiles were a glaring vulnerability to this kind of ship and losing even one was a devastating cost to a nation.
 
 In-game, aircraft and LRBM’s don’t exist! So battleships are the ultimate expression of power on the battlefield. A player wielding a battleship should feel like they control the battlefield and that they are essentially playing a boss. This comes at the expense of speed and maneuverability. Players may find themselves resource starved when they spend all their time moving from fight to fight rather than mining asteroids.
 22-30 module slots
 ## Battleship Hull Statistics* (To be updated based on balance/design changes)
-### Takahe Class Battleship
+### Takahe Class Dreadnought
 One-line: This is a relatively small battleship, fast for it’s class. Thankfully, it’s still a battleship and therefore enormous.
 * Module Slots: 22
 * Weapons: 4
@@ -155,7 +155,7 @@ One-line: This is a relatively small battleship, fast for it’s class. Thankful
 * Base Health: 500
 * Base Shields: 250
 
-### Cormorant Class Battleship
+### Cormorant Class Dreadnought
 One-line: A generalist ship-of-the-line, used by militaries everywhere, before the plague.
 * Module Slots: 26
 * Weapons: 5
@@ -165,7 +165,7 @@ One-line: A generalist ship-of-the-line, used by militaries everywhere, before t
 * Base Health: 750
 * Base Shields: 250
 
-### Rheidae Class Battleship
+### Rheidae Class Dreadnought
 One-line: An experimental ship attempting to convert excess engine power to shields. Unfortunately the conversion process is inefficient, leaving you slow, but well protected.
 * Module Slots: 24
 * Weapons: 4
@@ -175,7 +175,7 @@ One-line: An experimental ship attempting to convert excess engine power to shie
 * Base Health: 500
 * Base Shields: 1000
 
-### Struthio Class Battleship
+### Struthio Class Dreadnought
 One-line: Less a ship and more an enormous hunk of metal rocketed through space by comically oversized engines. Yay may not have much in the way of guns, but you will win EVERY game of chicken.
 * Module Slots: 26
 * Weapons: 2
