@@ -1,13 +1,5 @@
 Note: to run the game now, you must click Celeritas > Load Main Menu Scenes first.
 
-
-
-## How to put your System into a Module
-
-Systems are stored in GameData>Systems:
-
-![image](https://user-images.githubusercontent.com/19755210/118822813-d08aee00-b8fb-11eb-98bc-b75ac4ca25e4.png)
-
 What is a System?
 A system is something that modifies the way an entity behaves. It might give a ship extra health, a projectile extra damage, or in this case, pull enemy ships towards whatever entity its attached to:
 ![image](https://user-images.githubusercontent.com/19755210/118823152-1942a700-b8fc-11eb-89eb-9eb4319e9dac.png)
@@ -16,6 +8,43 @@ What is a Module?
 A module is an in-game object. They are what you install onto your ship to get cool effects. They are what the player physically sees when they enter that neato build menu:
 ![image](https://user-images.githubusercontent.com/19755210/118823404-4ee79000-b8fc-11eb-8635-d3b1b6760a33.png)
 In the image above, Modules are what's in the player's inventory and on the ship. When the player equips a Module to their ship, it will apply one or more Systems onto their ship, making cool things happen.
+
+
+In other words, to create a Module, we need to create the logic for its behaviour. This is called a System. A module's effects can be caused by many modules, or just one.
+
+## How to create a System
+
+System c# code is contained in Scripts > Systems
+
+![image](https://user-images.githubusercontent.com/19755210/118828581-bc95bb00-b900-11eb-9eef-a2d3391f4d8b.png)
+
+Systems need to inherit from ModifierSystem. This means that they need to specify what types of entity the System will affect. For example, the GravityWell system affects Ships, while the RateOfFire System affects Weapons.
+
+Systems should also have the following code at the top:
+`[CreateAssetMenu(fileName = "Modifier Name", menuName = "Celeritas/Modifiers/Modifier Name")]`
+This will let you create data for your System later.
+
+Systems are event-based. For example, the RateOfFire System listens to two events: when it is added to the entity, and when it is removed. When it is added, it modifies the weapons stats such that its rate of fire is higher. When it is removed, it reverts that change.
+The Gravity Well System listens for when the Ship entity is updated, and applies forces on all entities around it within a given radius, to pull or push them.
+
+To allow your System to listen to an event, it must implement an interface. IEntityUpdated listens for when the Entity is updated, IEntityEffectAdded listens for when the effect is added, and so on and so forth.
+You can see all of the interfaces available under Scriptables > Interfaces
+
+![image](https://user-images.githubusercontent.com/19755210/118829976-f1564200-b901-11eb-89f3-e338c9e848d9.png)
+
+You might notice that the structure for the event is like this:
+`public void OnEntityUpdated(Entity entity, ushort level)`
+'level' refers to the level of the Module that contains your System. The module should get stronger as it levels up.
+Entity is the entity that the System is acting on. If your target is a ship, it'll be a ship (you'll need to cast it though, of course)
+
+System code should be generalised. For example, the GravityWell.cs System logic allows for 2 different types of System data; one that causes enemy ships to be pulled towards the player, and one that causes enemy ships to be pushed away from the player. This is done by 
+
+
+## How to put your System into a Module
+
+System Data are stored in GameData>Systems:
+
+![image](https://user-images.githubusercontent.com/19755210/118822813-d08aee00-b8fb-11eb-98bc-b75ac4ca25e4.png)
 
 Ok, So now you've got your System all set up, how do you turn it into a Module the player can place on their ship?
 
