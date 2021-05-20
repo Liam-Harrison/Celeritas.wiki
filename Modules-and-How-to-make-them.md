@@ -27,7 +27,7 @@ In other words, to create a Module, we need to create the logic for its behaviou
 ## How to create a System
 ### Creating the code for your System
 
-System c# code is contained in Scripts > Systems
+System c# code is contained in Scripts > Scriptables > Systems
 
 ![image](https://user-images.githubusercontent.com/19755210/118828581-bc95bb00-b900-11eb-9eef-a2d3391f4d8b.png)
 
