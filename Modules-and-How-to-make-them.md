@@ -123,8 +123,9 @@ If you click on the 'Icon' and 'Background' sections, you'll be able to pick a b
 Also, pick a prefab for your System by clicking the circle-with-dot under 'prefab'. If you're looking for something in the project, I like to click on 'assets' rather than 'scene', and search for 'module_'. For this tutorial, I'm just going to re-use the module_scrap prefab:
 ![image](https://user-images.githubusercontent.com/19755210/118825615-2bbde000-b8fe-11eb-853f-838d3de2d626.png)
 
-Next, we want to add our System to the Module. Do that by clicking that little tick box, 'Has Default Ship Effects'. 
+Next, we want to add our System to the Module. Do that by clicking the ticky box that corresponds to the type of target your system has. So if your system targets weapons, tick the 'has weapon effects' box, if it targets ships, tick the 'has ship effects' box, and so on. 
 This should open up a little menu with a '+'. Click that too:
+(Note that the screenshot below is from an older version of the code, which is why it says 'has default ship effects' instead. The rest is the same!)
 
 ![image](https://user-images.githubusercontent.com/19755210/118824509-3fb51200-b8fd-11eb-99f0-c90f1a3416bd.png)
 
