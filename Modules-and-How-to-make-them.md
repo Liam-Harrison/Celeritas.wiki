@@ -56,7 +56,8 @@ Note, you'll be making Data for your system. This means you'll probably want to 
 So you should be making some of the variables of your System [SerializeField] s.
 To summarise all of this, here is a simple example of some system code:
 
-`[CreateAssetMenu(fileName = "New Weapon Rate Of Fire Modifier", menuName = "Celeritas/Modifiers/Weapon Rate Of Fire")]
+`
+[CreateAssetMenu(fileName = "New Weapon Rate Of Fire Modifier", menuName = "Celeritas/Modifiers/Weapon Rate Of Fire")]
 public class WeaponRateOfFire : ModifierSystem, IEntityEffectAdded, IEntityEffectRemoved
 {
 	[SerializeField, Title("Rate Of Fire Percentage (0.5 would add 50%)")]
