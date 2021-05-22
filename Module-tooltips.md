@@ -42,6 +42,30 @@ RETURNING PROJECTILES
 > NAME:
 > * Projectiles will return to fired location upon contact with targets or end of range is reached.
 
+CHAIN PROJECTILES
+> NAME:
+> * Upon contact with target, projectiles will chain-impact with closest adjacent enemy up to a range of 50 metres. (SUBJECT TO CHANGE)
+
+FORKING PROJECTILES
+> NAME:
+> * Latest duplication technology allows projectiles to, upon contact, duplicate itself and spread beyond a target.
+
+NOVA PROJECTILES
+> NAME: Nova
+> * Upon reaching max range without contact with a target, projectiles will nova and create many copies of itself in a 360 degree radius.
+
+CARDINAL FIRE
+> NAME: Cardinal Fire
+> * Projectiles fire from all sides of the ship upon shooting.
+
+HOMING PROJECTILES
+> NAME:
+> * Projectiles will aim for targets closest to ship, and travel towards them.
+
+PIERCING PROJECTILES
+> NAME:
+> * Replicating experimental technology not yet (supposedly) available to the public, projectiles are able to pass through targets without being destroyed.
+
 ## CUSTOM MODULES
 
 CONTAINMENT MODULE
