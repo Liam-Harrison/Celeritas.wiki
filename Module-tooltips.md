@@ -2,15 +2,15 @@
 
 FIRE RATE
 > NAME:
-> Increases fire rate.
+> * Increases fire rate.
 
 SHIP REPAIR SPEED
 > NAME: Regenerative hull
-> Ship hull will constantly, but slowly, regenerate.
+> * Ship hull will constantly, but slowly, regenerate.
 
 SHIP SHIELD STRENGTH
 > NAME:
-> Increases shield strength by 50%.
+> * Increases shield strength by 50%.
 
 DEFLECTIVE PLATING
 > NAME:
