@@ -66,6 +66,18 @@ PIERCING PROJECTILES
 > NAME:
 > * Replicating experimental technology not yet (supposedly) available to the public, projectiles are able to pass through targets without being destroyed.
 
+LOOPY PROJECTILES
+> NAME: Projectile orbit
+> * Possible due to extensive studies of gravity on Saturn's rings, projectiles orbit around point of origin once max range has been reached.
+
+VAMPIRE PROJECTILES - LIFE
+> NAME:
+> * Upon contact, projectiles will drain strength from enemy ship and feed it back, restoring hull strength by proportion of damage done.
+
+VAMPIRE PROJECTILES - SHIELD
+> NAME:
+> * Upon contact, projectiles will drain strength from enemy ship and feed it back, restoring shield strength by proportion of damage done.
+
 ## CUSTOM MODULES
 
 CONTAINMENT MODULE
