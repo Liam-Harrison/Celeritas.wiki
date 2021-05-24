@@ -198,3 +198,7 @@ This structure is based off the layout you set up in your Module Data (GameData/
 ![image](https://user-images.githubusercontent.com/19755210/119313932-7309ef00-bcb7-11eb-916d-a6dd0be65220.png)
 
 9. Test our your new Module!
+
+Note: If you open your Module Prefab (Assets/Prefabs/Modules), you can add extra objects to it, that will appear when the player places those modules onto their ship. For example, you can add cubes by right clicking > 3D Object > Cube. 
+
+![image](https://user-images.githubusercontent.com/19755210/119314832-88334d80-bcb8-11eb-89f2-9b5b53a20a73.png)
