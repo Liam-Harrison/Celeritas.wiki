@@ -4,6 +4,7 @@ There will be three sections in this document:
 - creating code for your Modifier System
 - creating data for your Modifier System
 - creating a Module that contains your Modifier System Data
+- creating a Prefab (premade entity) object for your Module
 
 ### What is a System?
 A system is something that modifies the way an entity behaves. It might give a ship extra health, a projectile extra damage, or in this case, pull enemy ships towards whatever entity its attached to:
@@ -164,3 +165,36 @@ Now all you need to do is save and run the game, and when you press tab to go in
 
 ![image](https://user-images.githubusercontent.com/19755210/118826872-3331b900-b8ff-11eb-8a34-e5df20c279ab.png)
 
+## How to create your Module Prefab
+
+The last thing we need to do is set up a prefab for your module. Here are the steps:
+
+1. right click anywhere in your hierarchy, and click >Create Empty. Call it whatever you are planning on calling your module.
+2. Navigate to Assets/Prefabs/Modules. Drag your new, empty game object into that folder. It should turn blue in the hierarchy view.
+
+![image](https://user-images.githubusercontent.com/19755210/119312555-dbf06780-bcb5-11eb-8886-42df0c6533c5.png)
+
+3. Delete the hierarchy object. Double click the object you just copied into Prefabs/Modules.
+4. Add 2 components to this object via the 'Add Component' Button. Search 'module' to make them both appear: we want to add 'Module Entity' and 'Module Builder'.
+
+![image](https://user-images.githubusercontent.com/19755210/119312784-2671e400-bcb6-11eb-9b1e-78a51cc910a6.png)
+
+5. Choose what type of effects your module will have under Module Entity > 'Has Ship/Ship Weapon/Ship Projectile Effects' tick boxes. Expand the menu that appears with '+', and then click the little circle button to choose the effect collection (s) you want associated with your module.
+
+![image](https://user-images.githubusercontent.com/19755210/119313017-633ddb00-bcb6-11eb-8b5f-4b55797c82b9.png)
+
+6. In Module Builder, setup the floor prefab by clicking the little circle with a dot in it, clicking the 'assets' tab and searching 'module'. Click on 'module_floor'. Also, by using the little circle-with-dot under the 'Module' menu, choose the Module Data for your module.
+
+![image](https://user-images.githubusercontent.com/19755210/119313297-badc4680-bcb6-11eb-89df-18f4bf2b1a63.png)
+
+7. Once this has all been completed, click 'Generate Floors'. If it throws you an error, try double-clicking on your object to re-open it and clicking the 'Generate Floors' Button again. Once you have done this, you should see that a FloorGroup object has been created inside your prefab's hierarchy:
+
+![image](https://user-images.githubusercontent.com/19755210/119313575-0d1d6780-bcb7-11eb-9d33-9b902cda0ec0.png)
+
+This structure is based off the layout you set up in your Module Data (GameData/Modules). If you want to change the structure and re-generate it, the Generate Floors button will create a second FloorGroup, so be sure to remember to delete your old one.
+
+8. Now, reference your generated prefab inside your Module Data (Assets/GameData/Modules). Click the circle-with-a-dot under the Prefab title, navigate to the assets tab, and search & select the name of the prefab you just created.
+
+![image](https://user-images.githubusercontent.com/19755210/119313932-7309ef00-bcb7-11eb-916d-a6dd0be65220.png)
+
+9. Test our your new Module!
