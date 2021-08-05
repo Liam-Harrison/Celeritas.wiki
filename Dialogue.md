@@ -1,3 +1,5 @@
+## At this juncture, dialog has been cut as a feature. It may appear in a limited fashion as part of a tutorial, but will not be a headlining feature of the game.
+
 Dialogue appears as a large text box with a profile picture:
 -In the opening tutorial where it is set on the ship, NOT in the active flying stage of the tutorial (where the player will learn the controls)
 -when at the space station, interacting with fellow crew members
