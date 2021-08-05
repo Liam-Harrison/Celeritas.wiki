@@ -1,5 +1,3 @@
-### This page contains documentation on a system that is a significant work in progress. Please make sure to discuss with other team members prior to implementing these features.
-
 [How to make Modules](https://github.com/Liam-Harrison/Celeritas/wiki/Modules-and-How-to-make-them)
 
 # How do modules work?
@@ -30,6 +28,8 @@ If you think to yourself ‘this module would be useful for almost any ship buil
 ## What is a ‘custom module’?
 A custom module is a module that you can bring a limited number of to a mission. For example, before starting a run, you may bring a set of 6 custom modules with you that you have the option to build during that run. These are the modules that are fairly niche, those upgrades that are not generally applicable (and therefore don’t work as basic modules) and have a decent potential to not work for a particular ship build (And therefore will be a disappointment to see as a random boss-drop).
 
+## Due to the removal of the space-station as a likely feature, these modules will be in the typical drop-pool but each set of three module selections may only ever contain 1 custom module, to prevent players being limited to choosing only niche options.
+
 ## Examples of a custom module
 * Mine converter (Your ship stops firing projectiles, and instead drops mines that detonate when enemy ships approach, firing a few bonus projectiles and doing a bit more damage.)
 * Knockback
@@ -52,7 +52,7 @@ A custom module is a module that you can bring a limited number of to a mission.
 Boss modules are those that are exceptionally powerful in a base mechanical sense. These are the modules that any player should be excited to see, regardless of the build they are pursuing. That being said, if we do our job right, there should be enough available builds that we can possibly make modules that are appropriate for all of them.
 
 ## Examples of a boss module
-Most if not all projectile behaviour modules. Typically projectiles fire in a straight line out in an arc from the front of your ship. These are the modules that change that. Many of these modules will have built in projectile number increases, so that they continue to function even if the player does not invest in the ‘weapon projectile count’ basic module.
+Most if not all projectile behavior modules. Typically projectiles fire in a straight line out in an arc from the front of your ship. These are the modules that change that. Many of these modules will have built in projectile number increases, so that they continue to function even if the player does not invest in the ‘weapon projectile count’ basic module.
 * Projectiles Return to you
 * Projectiles Move in a angular wave pattern (Increased projectile speed and distance to not penalize weapon range)
 * Projectiles chain between targets
