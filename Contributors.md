@@ -16,4 +16,6 @@ Programmer, Minion: T Russell
 Composer: Judd Harley
 
 VOLUNTEER artist: Monique
+
+Programmer: Anthony Tran
 ```
