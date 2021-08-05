@@ -31,7 +31,7 @@
 
 <details>
 <summary>The Schedule</summary>
-* [[Development Schedule|Development Schedule]]
+* [[Development Schedule|Development Schedule]]   <br />
 * [[Semester 2 Development Schedule|Semester 2 Development Schedule]]
 </details>
 
