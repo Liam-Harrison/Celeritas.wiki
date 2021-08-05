@@ -1,7 +1,7 @@
 # How do hulls work?
 Hulls are the foundation upon which a player ship is built. It controls the number of module slots and weapons the player has access to during their runs, as well as their ships base speed, turning speed, mass, health and shields.
 
-Hulls are broken down into 3 categories Corvette(Small)/Destroyer(Medium)/Battleship(Large). Each of these categories has a general specialization and each ship within these categories has its own unique advantages and drawbacks.
+Hulls are broken down into 3 categories Corvette(Small)/Destroyer(Medium)/Dreadnought(Large). Each of these categories has a general specialization and each ship within these categories has its own unique advantages and drawbacks.
 
 # What is *not* a hull?
 Hulls primarily affect the base statistics of your ship that can then be modified later by things like weapon choice and modules. There is a potential in the future to give each hull its own unique ability, though that is not currently within scope.
@@ -142,9 +142,9 @@ One-line: This powerful destroyer is slow, but can match some battleships in a s
 ## What is a ‘Dreadnought’?
 In conventional ship combat a Dreadnought was eventually considered so expensive, obvious and slow that they were made obsolete. These ships were true monsters of war that could out range, punch and tank any other ship in the sea. Unfortunately aircraft and long ranged missiles were a glaring vulnerability to this kind of ship and losing even one was a devastating cost to a nation.
 
-In-game, aircraft and LRBM’s don’t exist! So battleships are the ultimate expression of power on the battlefield. A player wielding a battleship should feel like they control the battlefield and that they are essentially playing a boss. This comes at the expense of speed and maneuverability. Players may find themselves resource starved when they spend all their time moving from fight to fight rather than mining asteroids.
+In-game, aircraft and LRBM’s don’t exist! So Dreadnoughts are the ultimate expression of power on the battlefield. A player wielding a Dreadnought should feel like they control the battlefield and that they are essentially playing a boss. This comes at the expense of speed and maneuverability. Players may find themselves resource starved when they spend all their time moving from fight to fight rather than mining asteroids.
 22-30 module slots
-## Battleship Hull Statistics* (To be updated based on balance/design changes)
+## Dreadnought Hull Statistics* (To be updated based on balance/design changes)
 ### Takahe Class Dreadnought
 One-line: This is a relatively small battleship, fast for it’s class. Thankfully, it’s still a battleship and therefore enormous.
 * Module Slots: 22
@@ -176,7 +176,7 @@ One-line: An experimental ship attempting to convert excess engine power to shie
 * Base Shields: 1000
 
 ### Struthio Class Dreadnought
-One-line: Less a ship and more an enormous hunk of metal rocketed through space by comically oversized engines. Yay may not have much in the way of guns, but you will win EVERY game of chicken.
+One-line: Less a ship and more an enormous hunk of metal rocketed through space by comically oversized engines. You may not have much in the way of guns, but you will win EVERY game of chicken.
 * Module Slots: 26
 * Weapons: 2
 * Speed: 700
@@ -185,7 +185,7 @@ One-line: Less a ship and more an enormous hunk of metal rocketed through space 
 * Base Health: 900
 * Base Shields: 250
 
-### Dromaius Class Dreadnought
+### Dromaius Class Super-Dreadnought
 One-line: This behemoth of a vessel is the largest ship that the station could possibly support; you’re slow, unyielding and unshielded, but hell have no wrath like your guns.
 * Module Slots: 30
 * Weapons: 6
