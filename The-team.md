@@ -45,3 +45,10 @@
 **Role:** Lead artist
 
 **Skills:** General all rounder, have developed knowledge on multiple skill sets and always willing to learn more. Typically take on design roles when given the opportunity but am more about enabling my team so often fill whatever roles are lacking in group situations. Through university based game projects I've worked on multiple design roles, was an artist for a basic blocky voxelart game, implemented a range of particle effects but have not utilized my programming skill set yet.
+
+# Anthony Tran:
+
+**Role:** Programmer
+
+**Skills:** 
+
