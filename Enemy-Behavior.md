@@ -34,3 +34,11 @@ One-line: This fast-yet-durable enemy ship will attempt to interpose itself betw
 * Turning Speed: 250 
 * Base Health: 250
 * Base Shields: 100
+
+## Medium Enemies
+
+Powerful enemy ships that provide support and utility roles to allied ships, the ships are about making their allies more dangerous (Not to say that they can't attack on their own)
+
+## Heavy Enemies
+
+Extremely deadly enemy ships that can end runs all on their own. The ships like to hang back and use allies as fodder, their weapons and powerful, but well telegraphed, skilled players should be able to take down a heavy enemy while taking no damage, but it should require skill and forethought.
