@@ -1,3 +1,11 @@
+(06/08/2021)
+Proposed UI update based on feedback from Andrew Trevilian. 
+![Updated UI 06/08/2021](https://media.discordapp.net/attachments/829326500809539604/872871773274796132/UI_Update.png?width=719&height=407)
+* Active abilities to be placed above health bar to improve information density
+* Minimap moved to bottom right to avoid screen bracketing
+* Top left module and metal display removed as information is irrelevant in combat
+
+
 (24/4/2021)
 Basic HUD has been implemented. See image below for current implementation:
 ![image](https://user-images.githubusercontent.com/19755210/115946411-402bda00-a504-11eb-8d6a-857b9bd09a90.png)
