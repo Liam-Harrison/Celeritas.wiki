@@ -50,5 +50,5 @@
 
 **Role:** Programmer
 
-**Skills:** 
+**Skills:** Have had a variety of programming roles within university games projects and completed a professional placement with The Reece Group. 2 years of industry experience in front-end development within the UI/UX space. Experienced in Java, C#, C++, Python, and Ruby programming languages.
 
