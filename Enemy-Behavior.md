@@ -44,4 +44,4 @@ Powerful enemy ships that provide support and utility roles to allied ships, the
 Extremely deadly enemy ships that can end runs all on their own. The ships like to hang back and use allies as fodder, their weapons and powerful, but well telegraphed, skilled players should be able to take down a heavy enemy while taking no damage, but it should require skill and forethought.
 
 ## Proposed Designs
-(Sarah) There is a FollowTheLeader system being implemented in my branch. It could be used to make enemies follow one-another in a chain; think like the space invaders type thing, with a swarm of enemies that move around in a wave-like pattern, following one-another. Or alternatively, a big centipede type enemy maybe, like the worm in terraria. 
+(Sarah) There is a FollowTheLeader system being implemented in my branch. It could be used to make enemies follow one-another in a chain; think like the space invaders type thing, with a swarm of enemies that move around in a wave-like pattern, following one-another. Or alternatively, a big centipede type enemy maybe, like the worm in terraria, with destroyable segments.
