@@ -122,6 +122,18 @@ REVENGE DRIVE
 > NAME:
 > * Taking damage surges that energy to the ship's artillery, temporarily increasing damage in parallel to damage taken.
 
+PHOENIX DRIVE
+> NAME: Phoenix Surge
+> * Throws your excess energy reserves into the combustion engine when health is low, causing a large explosion. Somehow, though, it won't damage your ship, only enemies in your vicinity.
+
+STYLE DRIVE
+> NAME: Evasive Support
+> * If the player avoids damage, this module will give the player extra damage. It is a double-edged sword, however; moving extra energy into your weapon in this way will reduce the strength of your shields.
+
+ENEMY HEALTH BARS
+> NAME: System Privacy Infiltrator
+> * By tapping into enemy hardware, enemy ship health and shield strength becomes visible.
+
 ## CUSTOM MODULES
 
 CONTAINMENT MODULE
