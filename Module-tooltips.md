@@ -78,6 +78,26 @@ VAMPIRE PROJECTILES - SHIELD
 > NAME:
 > * Upon contact, projectiles will drain strength from enemy ship and feed it back, restoring shield strength by proportion of damage done.
 
+EXPLODING PROJECTILES
+> NAME: Explosive 
+> * Upon contact, projectiles explode, dealing damage in a small vicinity.
+
+DISABLING PROJECTILES
+> NAME: System shut down
+> * Projectiles are encoded with alien technology, temporarily cutting off a ship's circuits upon contact; disables the target's shields, weapons, and engines.
+
+ZOMBIE PROJECTILES
+> NAME: Zombie Infusion
+> * When an enemy is dealt a final blow by a projectile, grants a chance for them to revive and be aligned with the player. The ship has slower movement and firing speed.
+
+ACIDIC PROJECTILES
+> NAME: Acidic infusion
+> * Projectiles seeping with corrosive material slowly disintegrate the target's hull, dealing damage over time.
+
+POISON CLOUD PROJECTILES
+> NAME: Poison Cloud
+> * Upon contact, releases a cloud of poison that damages anything that enters it.
+
 ## CUSTOM MODULES
 
 CONTAINMENT MODULE
