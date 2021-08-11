@@ -87,16 +87,40 @@ DISABLING PROJECTILES
 > * Projectiles are encoded with alien technology, temporarily cutting off a ship's circuits upon contact; disables the target's shields, weapons, and engines.
 
 ZOMBIE PROJECTILES
-> NAME: Zombie Infusion
+> NAME: Zombie core
 > * When an enemy is dealt a final blow by a projectile, grants a chance for them to revive and be aligned with the player. The ship has slower movement and firing speed.
 
 ACIDIC PROJECTILES
-> NAME: Acidic infusion
+> NAME: Acidic Infusion
 > * Projectiles seeping with corrosive material slowly disintegrate the target's hull, dealing damage over time.
 
 POISON CLOUD PROJECTILES
 > NAME: Poison Cloud
 > * Upon contact, releases a cloud of poison that damages anything that enters it.
+
+SHIP PLATING
+> NAME: Bolstered Plating
+> * Reduces damage taken via reinforced hull plating.
+
+REPAIR DRONES
+> NAME:
+> * Gives the active ability to call on a squad of repair drones, who will attempt to replenish health. Drones can be damaged and destroyed.
+
+SHIELD DRONES
+> NAME: 
+> * Gives the active ability to call on a squad of shield drones, who will attempt to replenish shield. Drones can be damaged and destroyed.
+
+GUNNER DRONES
+> NAME: 
+> * Gives the active ability to call on a squad of gunner drones, who will orbit the ship and shoot enemies that come close. Drones can be damaged and destroyed.
+
+TIME DISTORTION DRIVE
+> NAME: 
+> * Creates a distorted pocket of time around the ship, which slows down enemies.
+
+REVENGE DRIVE
+> NAME:
+> * Taking damage surges that energy to the ship's artillery, temporarily increasing damage in parallel to damage taken.
 
 ## CUSTOM MODULES
 
