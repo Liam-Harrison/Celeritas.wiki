@@ -5,11 +5,11 @@ FIRE RATE
 > * Increases fire rate.
 
 SHIP REPAIR SPEED
-> NAME: Regenerative hull
+> NAME: Regenerative Hull
 > * Ship hull will constantly, but slowly, regenerate.
 
 SHIP SHIELD STRENGTH
-> NAME: Shield reinforcement
+> NAME: Shield Reinforcement
 > * Increases shield strength by 50%.
 
 DEFLECTIVE PLATING
@@ -17,15 +17,15 @@ DEFLECTIVE PLATING
 > * Decreases damage taken by hull by 15%.
 
 SHIP HULL STRENGTH
-> NAME: Hull reinforcement
+> NAME: Hull Reinforcement
 > * Increases hull strength by 33%.
 
 WEAPON PROJECTILE COUNT (ARC)
-> NAME: Arc shot
+> NAME: Arced Polarity
 > * Increases fire rate, with added projectiles being fired off-centre.
 
 WEAPON PROJECTILE COUNT (VOLLEY)
-> NAME: Volley shot
+> NAME: Dipole Volley
 > * Increases fire rate, with added projectiles being fired to the side of the ship.
 
 SHIP SPEED
@@ -35,19 +35,19 @@ SHIP SPEED
 ## BOSS MODULES
 
 ERRATIC PROJECTILES
-> NAME: Erratic instability
+> NAME: Erratic Instability
 > * Increased kinetic energy causes projectiles to follow zig-zag patterns; increases speed and range.
 
 RETURNING PROJECTILES
-> NAME: Reversible reaction
+> NAME: Reversible Reaction
 > * Projectiles will return to fired location upon contact with targets or end of range is reached.
 
 CHAIN PROJECTILES
-> NAME: Chain shot
+> NAME: Chain Bonding
 > * Upon contact with target, projectiles will chain-impact with closest adjacent enemy up to a range of 50 metres. (SUBJECT TO CHANGE)
 
 FORKING PROJECTILES
-> NAME: Splitting edge
+> NAME: Splitting Edge
 > * Latest duplication technology allows projectiles to, upon contact, duplicate itself and spread beyond a target.
 
 NOVA PROJECTILES
@@ -59,35 +59,35 @@ CARDINAL FIRE
 > * Projectiles fire from all sides of the ship upon shooting.
 
 HOMING PROJECTILES
-> NAME: Metallic attraction
+> NAME: Metallic Attraction
 > * Projectiles will aim for targets closest to ship, and travel towards them.
 
 PIERCING PROJECTILES
-> NAME: Piercing potential
+> NAME: Piercing Potential
 > * Replicating experimental technology not yet (supposedly) available to the public, projectiles are able to pass through targets without being destroyed.
 
 LOOPY PROJECTILES
-> NAME: Projectile orbit
+> NAME: Orbit Systemisation
 > * Possible due to extensive studies of gravity on Saturn's rings, projectiles orbit around point of origin once max range has been reached.
 
 VAMPIRE PROJECTILES - LIFE
-> NAME: Vampiric implant: Hull
+> NAME: Vampiric Implant: Hull
 > * Upon contact, projectiles will drain strength from enemy ship and feed it back, restoring hull strength by proportion of damage done.
 
 VAMPIRE PROJECTILES - SHIELD
-> NAME: Vampiric implant: Shield
+> NAME: Vampiric Implant: Shield
 > * Upon contact, projectiles will drain strength from enemy ship and feed it back, restoring shield strength by proportion of damage done.
 
 EXPLODING PROJECTILES
-> NAME: Combustion chip
+> NAME: Combustion Chip
 > * Upon contact, projectiles explode, dealing damage in a small vicinity.
 
 DISABLING PROJECTILES
-> NAME: System shut down
+> NAME: System Shutdown
 > * Projectiles are encoded with alien technology, temporarily cutting off a ship's circuits upon contact; disables the target's shields, weapons, and engines.
 
 ZOMBIE PROJECTILES
-> NAME: Zombie core
+> NAME: Necrosis Core
 > * When an enemy is dealt a final blow by a projectile, grants a chance for them to revive and be aligned with the player. The ship has slower movement and firing speed.
 
 ACIDIC PROJECTILES
@@ -149,7 +149,7 @@ PROJECTILE COMPRESSOR
 > * Compressed energy is conserved for optimal effect. Reduces max projectiles to 1, while damage and size is set to max potential.
 
 SHIELD KINETIC DIVERTER
-> NAME: Energy transference
+> NAME: Protective Energy Transference
 > * Thermal energy transfer allows a conversion of shield matter into projectile energy, increasing damage at the expense of your shield up to a value of 100%.
 
 EXTRADIMENSIONAL STORAGE UNIT
@@ -161,7 +161,7 @@ MASS COMPRESSION UNIT
 > * Defensive and weighted fittings, used to traverse asteroid planes in early explorations, increase ship mass, allowing ramming damage.
 
 LOCK ON
-> NAME: Lock on accuracy
+> NAME: Lock-on Accuracy
 > * Lock on to a target, dealing extra damage. Similar to standard lock on tech, but this is somehow unfamiliarly improved.
 
 COLLATERAL DAMAGE
