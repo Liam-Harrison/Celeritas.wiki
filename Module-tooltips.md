@@ -149,8 +149,8 @@ PROJECTILE COMPRESSOR
 > * Compressed energy is conserved for optimal effect. Reduces max projectiles to 1, while damage and size is set to max potential.
 
 SHIELD KINETIC DIVERTER
-> NAME:
-> * ?????????????????
+> NAME: Energy transference
+> * Thermal energy transfer allows a conversion of shield matter into projectile energy, increasing damage at the expense of your shield up to a value of 100%.
 
 EXTRADIMENSIONAL STORAGE UNIT
 > NAME: ^^
