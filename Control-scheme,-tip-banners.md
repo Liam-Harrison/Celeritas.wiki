@@ -10,11 +10,19 @@ The text reads as follows:
 
 > V: Next wave
 
-The box should be a rectangle shape, fitting all controls in smoothly, and all aligned to the right side. An example of the box design can be found below, so long as it won't be too time consuming.
+The box should be a rectangle shape, fitting all controls in smoothly, and all aligned to the right side. An example of the box design can be found below, so long as it won't be too time consuming. 
+
+Text should be legible, but should be on a transparent background so no more of the screen is taken up. This will not appear too much in game, as it should not be distracting to the player.
+
+-Could have a noticeable static-y look to it, mimicking the notion that it is coming through a radio.
 
 ### Tip banners will appear after periods of inactivity in many areas.
 
 The tip banner boxes should be long and rectangular, fitting in the tips with clear writing that stands out clearly.
+
+Text should be legible, but should be on a transparent background so no more of the screen is taken up. This will not appear too much in game, as it should not be distracting to the player.
+
+-Could have a noticeable static-y look to it, mimicking the notion that it is coming through a radio.
 
 The banners and instances of occurrence are listed as follows:
 
