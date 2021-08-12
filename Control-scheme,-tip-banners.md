@@ -1,5 +1,7 @@
 ### The control scheme will appear when the player first enters the arena after choosing his ship, one time only.
+
 The text reads as follows: 
+
 > W,A,S,D: Move
 
 > *LMB Icon*: Aim and shoot
@@ -39,9 +41,12 @@ Engine idleness can cause fuel and power wastage. Use [WASD] buttons to move. - 
 To customise and install modules, press [TAB]. - this will appear if the player has not pressed Tab after 30 seconds, and will appear after any of the following prompts should they appear: LMB, RMB, and WASD. It will stay on the screen for a period of 7 seconds or when the player clicks WASD, whichever comes **last**, and then after this it will disappear.
 
 FONT USED FOR ALL TEXT: AkhandSoft
-POSSIBLE ICONS USED FOR MOUSE ICONS: *mouse icon image here* must be white or the same colour as text
+
+POSSIBLE ICONS USED FOR MOUSE ICONS: 
+![two copies of a two-button mouse image, each with a button highlighted](images\diagrams\mouse_clicks.png) 
+must be white or the same colour as text
 
 POSSIBLE DESIGN EXAMPLES FOR TEXT BOXES
-*possible text box design image here*
+![An image with several text box styles, some with test tutorial text](images\concept_art\tutorial&popup_style.png)
 
 IF this design is not possible, stick with the same grey colour style used for the module menu.
