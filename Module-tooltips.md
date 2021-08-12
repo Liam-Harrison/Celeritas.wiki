@@ -1,7 +1,7 @@
 ## BASIC MODULES
 
 FIRE RATE
-> NAME:
+> NAME:^^
 > * Increases fire rate.
 
 SHIP REPAIR SPEED
@@ -9,45 +9,45 @@ SHIP REPAIR SPEED
 > * Ship hull will constantly, but slowly, regenerate.
 
 SHIP SHIELD STRENGTH
-> NAME:
+> NAME: Shield reinforcement
 > * Increases shield strength by 50%.
 
 DEFLECTIVE PLATING
-> NAME:
+> NAME: ^^
 > * Decreases damage taken by hull by 15%.
 
 SHIP HULL STRENGTH
-> NAME:
+> NAME: Hull reinforcement
 > * Increases hull strength by 33%.
 
 WEAPON PROJECTILE COUNT (ARC)
-> NAME:
+> NAME: Arc shot
 > * Increases fire rate, with added projectiles being fired off-centre.
 
 WEAPON PROJECTILE COUNT (VOLLEY)
-> NAME:
+> NAME: Volley shot
 > * Increases fire rate, with added projectiles being fired to the side of the ship.
 
 SHIP SPEED
-> NAME:
+> NAME: Thrust power
 > * Increases speed and acceleration by 50%.
 
 ## BOSS MODULES
 
 ERRATIC PROJECTILES
-> NAME: 
+> NAME: Erratic instability
 > * Increased kinetic energy causes projectiles to follow zig-zag patterns; increases speed and range.
 
 RETURNING PROJECTILES
-> NAME:
+> NAME: 
 > * Projectiles will return to fired location upon contact with targets or end of range is reached.
 
 CHAIN PROJECTILES
-> NAME:
+> NAME: Chain shot
 > * Upon contact with target, projectiles will chain-impact with closest adjacent enemy up to a range of 50 metres. (SUBJECT TO CHANGE)
 
 FORKING PROJECTILES
-> NAME:
+> NAME: Splitting edge
 > * Latest duplication technology allows projectiles to, upon contact, duplicate itself and spread beyond a target.
 
 NOVA PROJECTILES
@@ -55,15 +55,15 @@ NOVA PROJECTILES
 > * Upon reaching max range without contact with a target, projectiles will nova and create many copies of itself in a 360 degree radius.
 
 CARDINAL FIRE
-> NAME: Cardinal Fire
+> NAME: ^^
 > * Projectiles fire from all sides of the ship upon shooting.
 
 HOMING PROJECTILES
-> NAME:
+> NAME: Lock-on accuracy
 > * Projectiles will aim for targets closest to ship, and travel towards them.
 
 PIERCING PROJECTILES
-> NAME:
+> NAME: Piercing potential
 > * Replicating experimental technology not yet (supposedly) available to the public, projectiles are able to pass through targets without being destroyed.
 
 LOOPY PROJECTILES
