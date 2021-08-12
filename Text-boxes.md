@@ -1,4 +1,4 @@
-### Text boxes will appear during the game to show the **main control scheme, tips/reminders,** as well as potentially a warning of low health. This may be sufficiently conveyed however through a red vignette.
+### Text boxes will appear during the game to show the _main control scheme, tips/reminders,_ as well as potentially a warning of low health. This may be sufficiently conveyed however through a red vignette.
 
 Small text boxes will have a noticeable static-y look to it, mimicking the notion that it is coming through a radio. Text should be legible, but should be on a transparent background so no more of the screen is taken up. It should have a digital looking border in the shape of a simple square; a reference of such styles are linked below. This will not appear too much in game, as it should not be overly distracting to the player.
 
