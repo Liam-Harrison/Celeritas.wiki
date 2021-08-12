@@ -31,7 +31,7 @@ Engine idleness can cause fuel and power wastage. Use [WASD] buttons to move. - 
 To customise and install modules, press [TAB]. - this will appear if the player has not pressed Tab after 30 seconds, and will appear after any of the following prompts should they appear: LMB, RMB, and WASD. It will stay on the screen for a period of 7 seconds or when the player clicks WASD, whichever comes **last**, and then after this it will disappear.
 
 FONT USED FOR ALL TEXT: AkhandSoft
-ICONS USED FOR MOUSE ICONS: *mouse icon image here*
+POSSIBLE ICONS USED FOR MOUSE ICONS: *mouse icon image here* must be white or the same colour as text
 
 POSSIBLE DESIGN EXAMPLES FOR TEXT BOXES
 *possible text box design image here*
