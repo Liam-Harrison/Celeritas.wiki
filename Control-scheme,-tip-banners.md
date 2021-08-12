@@ -1,12 +1,20 @@
 ### The control scheme will appear when the player first enters the arena after choosing his ship, one time only.
 The text reads as follows: 
-W,A,S,D: Move
-*LMB Icon*: Aim and shoot
-*RMB Icon*: Tractor beam
-TAB: Build menu
-V: Next wave
+> W,A,S,D: Move
+
+> *LMB Icon*: Aim and shoot
+
+> *RMB Icon*: Tractor beam
+
+> TAB: Build menu
+
+> V: Next wave
+
+The box should be a rectangle shape, fitting all controls in smoothly, and all aligned to the right side. An example of the box design can be found below, so long as it won't be too time consuming.
 
 ### Tip banners will appear after periods of inactivity in many areas.
+
+The tip banner boxes should be long and rectangular, fitting in the tips with clear writing that stands out clearly.
 
 The banners and instances of occurrence are listed as follows:
 
