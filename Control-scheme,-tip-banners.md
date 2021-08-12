@@ -43,10 +43,10 @@ To customise and install modules, press [TAB]. - this will appear if the player 
 FONT USED FOR ALL TEXT: AkhandSoft
 
 POSSIBLE ICONS USED FOR MOUSE ICONS: 
-![two copies of a two-button mouse image, each with a button highlighted](images\diagrams\mouse_clicks.png) 
+![two copies of a two-button mouse image, each with a button highlighted](images/diagrams/mouse_clicks.png) 
 must be white or the same colour as text
 
 POSSIBLE DESIGN EXAMPLES FOR TEXT BOXES
-![An image with several text box styles, some with test tutorial text](images\concept_art\tutorial&popup_style.png)
+![An image with several text box styles, some with test tutorial text](images/concept_art/tutorial&popup_style.png)
 
 IF this design is not possible, stick with the same grey colour style used for the module menu.
