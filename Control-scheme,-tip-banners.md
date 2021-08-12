@@ -1,0 +1,31 @@
+### The control scheme will appear when the player first enters the arena after choosing his ship, one time only.
+The text reads as follows: 
+W,A,S,D: Move
+*LMB Icon*: Aim and shoot
+*RMB Icon*: Tractor beam
+TAB: Build menu
+V: Next wave
+
+### Tip banners will appear after periods of inactivity in many areas.
+
+The banners and instances of occurrence are listed as follows:
+
+To protect yourself, use */LMB icon/* to aim and fire. - this will appear if the player has not clicked LMB after 15 seconds. It will stay on the screen for a period of 7 seconds or when the player clicks the LMB, whichever comes **last**, and then after this it will disappear.
+
+To move foreign objects, click and hold */RMB icon/* to use your tractor beam. - this will appear if the player has not clicked RMB after 15 seconds. If the LMB tip banner appears first, then this will follow immediately after that banner. It will stay on the screen for a period of 7 seconds or when the player clicks the RMB, whichever comes **last**, and then after this it will disappear.
+
+Enemies are approaching. Begin the fight and call on the wave with [V]. - this will appear if the player has not clicked V after 15 seconds AS LONG AS the build menu has been opened. It will stay on the screen until the player clicks V, and then after this it will disappear.
+
+Active ability now available. Press [F] to use. - this will appear as soon as the player exits the build menu after installing this module and leaving it in upon exiting the build menu. It will stay on the screen for a period of 7 seconds or when the player clicks F, whichever comes **last**, and then after this it will disappear.
+
+Engine idleness can cause fuel and power wastage. Use [WASD] buttons to move. - this will appear if the player has not used WASD after 15 seconds, and will appear before LMB and RMB prompts, and TAB prompt. It will stay on the screen for a period of 7 seconds or when the player clicks WASD, whichever comes **last**, and then after this it will disappear.
+
+To customise and install modules, press [TAB]. - this will appear if the player has not pressed Tab after 30 seconds, and will appear after any of the following prompts should they appear: LMB, RMB, and WASD. It will stay on the screen for a period of 7 seconds or when the player clicks WASD, whichever comes **last**, and then after this it will disappear.
+
+FONT USED FOR ALL TEXT: AkhandSoft
+ICONS USED FOR MOUSE ICONS: *mouse icon image here*
+
+POSSIBLE DESIGN EXAMPLES FOR TEXT BOXES
+*possible text box design image here*
+
+IF this design is not possible, stick with the same grey colour style used for the module menu.
