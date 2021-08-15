@@ -103,7 +103,7 @@ One-line: The Lammergeier's shields have been overcharged at the expense of its 
 * Base Shields: 1000
 
 ### Infected Wedgetail
-One-line: The incredibly aggressive Wedgetail will pursue the player to fire its close range scrap cannons, hoping to protect its allies simply via applying too much pressure to the player ship.
+One-line: The incredibly aggressive Wedgetail will pursue the player to fire its close range scrap cannons, hoping to protect its allies simply via applying too much pressure to the player ship. Small enemies will in turn follow the Wedgetail granting all of them a speed boost for each ship following the Wedgetail.
 * Weapons: 3
 * Speed: 150
 * Mass: 10
