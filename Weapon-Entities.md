@@ -1,6 +1,20 @@
+###### [< back to main weapons page](Weapons)
+
 # Entities: Weapons
 
 Weapons are modules you can add to your ship that are able to damage enemies.  They may potentially have other functions, such as mining.
+
+- [Codebase](#codebase)
+- [Generic](#generic)
+  - [Weapon Data](#generic-weapon-data)
+  - [Weapon Entity Configuration](#generic-weapon-entity-configuration) 
+- [Walkthroughs](#walkthroughs)
+  - [New Weapon Logic](#how-to-add-new-weapon-logic)
+  - [New Data Fields](#how-to-add-new-data-fields)
+  - [New Weapon](#how-to-add-a-new-weapon)
+- [Implemented](#implemented)
+
+-----
 
 ## Codebase
 
@@ -75,6 +89,8 @@ Projectile Spawn: [The point projectiles spawn from (as a Transform).  Generally
 
 ![Current WeaponEntity Update method (08/04/2021)](images/walkthroughs/weaponEntity_update.PNG)
 
+## Walkthroughs
+
 ### How To Add New Data Fields
 
 0. [Remember to read the style guide](https://github.com/Liam-Harrison/Celeritas/wiki/Programming-Conventions) if you haven't already!
@@ -142,7 +158,10 @@ NB. This guide assumes you have already created any projectile and effect entiti
 
 ## Implemented
 
-* [weapon_autocannon](https://github.com/Liam-Harrison/Celeritas/wiki/Weapons:-weapon_autocannon)
-* [weapon_basic_charge](https://github.com/Liam-Harrison/Celeritas/wiki/Weapons:-weapon_basic_charge)
-* [weapon_gun](https://github.com/Liam-Harrison/Celeritas/wiki/Weapons:-weapon_gun)
-* [weapon_gun_tracking](https://github.com/Liam-Harrison/Celeritas/wiki/Weapons:-weapon_gun_tracking)
+[weapon_autocannon](weapon_autocannon)
+[weapon_laser](weapon_laser)
+[weapon_shrapnel](weapon_shrapnel)
+[weapon_sunburst](weapon_sunburst)
+[weapon_wave](weapon_wave)
+
+###### [< back to main weapons page](Weapons)

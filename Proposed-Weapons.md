@@ -1,4 +1,17 @@
-# How do weapons work?
+###### [< back to main weapons page](Weapons)
+
+-[How do weapons work?](#how-do-weapons-work)
+-[What is not a weapon?](#what-is-not-a-weapon)
+-[Proposed Weapons](#proposed-weapons)
+  -[Autocannon](#autocannon)
+  -[Overcharged Docking Clamps](#overcharged-docking-clamps)
+  -[Mining Laser](#mining-laser)
+  -[Shrapnel Cannon](#shrapnel-cannon)
+  -[Sunburst Plasma Cannon](#sunburst-plasma-cannon)
+
+---
+
+## How do weapons work?
 
 Weapons are the basic attack pseudo-modules that a player will use to attack enemies. These weapons are designed to all be fairly basic at their core, as they are merely a base upon which modules build.
 Weapons should be built with an eye to variety and compatibility with modules. This may end up being difficult as variety inherently increases the number of edge cases that modules will need to allow for.
@@ -75,3 +88,5 @@ Description:
 * Pros: 
 * Cons: 
 * Potential Implementation Issues: 
+
+###### [< back to main weapons page](Weapons)

@@ -1,12 +1,28 @@
+###### See also: [Modules](Modules), [Module tooltips](Module-tooltips)
+
+- [Introduction](#introduction)
+  -[What is a System?](#what-is-a-system)
+  -[What is a Module?](#what-is-a-module)
+-[How to create a System](#how-to-create-a-system)
+  -[Creating the code for your System](#creating-the-code-for-your-system)
+  -[Creating the data for your System](#creating-the-data-for-your-system)
+  -[How to put your System Data into a Module](#how-to-put-your-system-data-into-a-module)
+-[How to create your Module Prefab](#how-to-create-your-module-prefab)
+
+---
+## Introduction
+
 Note: to run the game now, you must click Celeritas > Load Main Menu Scenes first.
 
 There will be three sections in this document:
+
 - creating code for your Modifier System
 - creating data for your Modifier System
 - creating a Module that contains your Modifier System Data
 - creating a Prefab (premade entity) object for your Module
 
 ### What is a System?
+
 A system is something that modifies the way an entity behaves. It might give a ship extra health, a projectile extra damage, or in this case, pull enemy ships towards whatever entity its attached to:
 
 ![image](https://user-images.githubusercontent.com/19755210/118823152-1942a700-b8fc-11eb-89eb-9eb4319e9dac.png)
@@ -14,18 +30,19 @@ A system is something that modifies the way an entity behaves. It might give a s
 The full name for a System is 'Modifier System'. Effects are made up of Modifier Systems.
 
 ### What is a Module?
+
 A module is an in-game object. They are what you install onto your ship to get cool effects. They are what the player physically sees when they enter that neato build menu:
 
 ![image](https://user-images.githubusercontent.com/19755210/118823404-4ee79000-b8fc-11eb-8635-d3b1b6760a33.png)
 
 In the image above, Modules are what's in the player's inventory and on the ship. When the player equips a Module to their ship, it will apply one or more Systems onto their ship, making cool things happen.
 
-
 In other words, to create a Module, we need to create the logic for its behaviour. This is called a System. A module's effects can be caused by many modules, or just one.
 
 ***
 
 ## How to create a System
+
 ### Creating the code for your System
 
 System c# code is contained in Scripts > Scriptables > Systems
@@ -51,7 +68,6 @@ You might notice that the structure for the event is like this:
 'level' refers to the level of the Module that contains your System. The module should get stronger as it levels up.
 Entity is the entity that the System is acting on. If your target is a ship, it'll be a ship (you'll need to cast it though, of course)
 
-
 Note, you'll be making Data for your system. This means you'll probably want to make a few variations of it. For example, if the Force Multiplier of the Gravity Well is positive, it will pull enemies towards the player, whereas if it is negative, it will push them away -- this forms two different modules, the gravity well, and the gravity geyser.
 
 So you should be making some of the variables of your System [SerializeField] s.
@@ -61,32 +77,32 @@ To summarise all of this, here is a simple example of some system code:
 [CreateAssetMenu(fileName = "New Weapon Rate Of Fire Modifier", menuName = "Celeritas/Modifiers/Weapon Rate Of Fire")]
 public class WeaponRateOfFire : ModifierSystem, IEntityEffectAdded, IEntityEffectRemoved
 {
-	[SerializeField, Title("Rate Of Fire Percentage (0.5 would add 50%)")]
-	private float percentage;
+    [SerializeField, Title("Rate Of Fire Percentage (0.5 would add 50%)")]
+    private float percentage;
 
-	[SerializeField, Title("Extra Percentage to add per level")]
-	private float percentageExtraPerLevel;
-	public override bool Stacks => false;
+    [SerializeField, Title("Extra Percentage to add per level")]
+    private float percentageExtraPerLevel;
+    public override bool Stacks => false;
+    
+    public override SystemTargets Targets => SystemTargets.Weapon;
+    
+    public void OnEntityEffectAdded(Entity entity, ushort level)
+    {
+        WeaponEntity weapon = (WeaponEntity)entity;
+        float totalPercent = percentage + (level * percentageExtraPerLevel);
+        float amountToAdd = totalPercent * weapon.RateOfFire;
+        weapon.RateOfFire += (uint)(amountToAdd);
+    }
+    
+    public void OnEntityEffectRemoved(Entity entity, ushort level)
+    {
+        WeaponEntity weapon = (WeaponEntity)entity;
+        float totalPercent = percentage + (level * percentageExtraPerLevel);
+        float amountToSubtract = totalPercent * weapon.RateOfFire;
+        weapon.RateOfFire -= (uint)(amountToSubtract);
+    }
 
-	public override SystemTargets Targets => SystemTargets.Weapon;
-
-	public void OnEntityEffectAdded(Entity entity, ushort level)
-	{
-		WeaponEntity weapon = (WeaponEntity)entity;
-		float totalPercent = percentage + (level * percentageExtraPerLevel);
-		float amountToAdd = totalPercent * weapon.RateOfFire;
-		weapon.RateOfFire += (uint)(amountToAdd);
-	}
-
-	public void OnEntityEffectRemoved(Entity entity, ushort level)
-	{
-		WeaponEntity weapon = (WeaponEntity)entity;
-		float totalPercent = percentage + (level * percentageExtraPerLevel);
-		float amountToSubtract = totalPercent * weapon.RateOfFire;
-		weapon.RateOfFire -= (uint)(amountToSubtract);
-	}
 }`
-
 
 ### Creating the data for your System
 
@@ -102,9 +118,7 @@ Then modify its properties as you see fit.
 
 ![image](https://user-images.githubusercontent.com/19755210/118831610-3fb81080-b903-11eb-8416-5525e84ebcc0.png)
 
-
 ***
-
 
 ## How to put your System Data into a Module
 
@@ -136,11 +150,9 @@ You should see a screen like the one below. Click the little circle-with-a-dot-i
 
 If you want to add multiple systems, just click the plus button again, and repeat the same steps.
 
-
 Next, you can choose what shape you want your Module to be. Under Module Layout, click on the squares to toggle them on and off, to make whatever shape you want in the 3x3 grid. Here's what it should look like when it's done:
 
 ![image](https://user-images.githubusercontent.com/19755210/118825063-b6520f80-b8fd-11eb-9282-a844192a6479.png)
-
 
 Now our system data is all good! But how do we test it?
 Well as of (19/5), we are gonna put it straight into the player's inventory, so when you play the game you can test placing it, and then seeing what effect it has!
