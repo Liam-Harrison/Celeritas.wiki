@@ -1,13 +1,13 @@
 ###### See also: [Modules](Modules), [Module tooltips](Module-tooltips)
 
 - [Introduction](#introduction)
-  -[What is a System?](#what-is-a-system)
-  -[What is a Module?](#what-is-a-module)
-  -[How to create a System](#how-to-create-a-system)
-  -[Creating the code for your System](#creating-the-code-for-your-system)
-  -[Creating the data for your System](#creating-the-data-for-your-system)
-  -[How to put your System Data into a Module](#how-to-put-your-system-data-into-a-module)
-  -[How to create your Module Prefab](#how-to-create-your-module-prefab)
+  - [What is a System?](#what-is-a-system)
+  - [What is a Module?](#what-is-a-module)
+- [How to create a System](#how-to-create-a-system)
+  - [Creating the code for your System](#creating-the-code-for-your-system)
+  - [Creating the data for your System](#creating-the-data-for-your-system)
+- [How to put your System Data into a Module](#how-to-put-your-system-data-into-a-module)
+- [How to create your Module Prefab](#how-to-create-your-module-prefab)
 
 ---
 
