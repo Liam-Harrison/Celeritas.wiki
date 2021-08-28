@@ -1,13 +1,13 @@
 ###### [< back to main weapons page](Weapons)
 
--[How do weapons work?](#how-do-weapons-work)
--[What is not a weapon?](#what-is-not-a-weapon)
--[Proposed Weapons](#proposed-weapons)
-  -[Autocannon](#autocannon)
-  -[Overcharged Docking Clamps](#overcharged-docking-clamps)
-  -[Mining Laser](#mining-laser)
-  -[Shrapnel Cannon](#shrapnel-cannon)
-  -[Sunburst Plasma Cannon](#sunburst-plasma-cannon)
+- [How do weapons work?](#how-do-weapons-work)  
+- [What is not a weapon?](#what-is-not-a-weapon)
+- [Proposed Weapons](#proposed-weapons)
+  - [Autocannon](#autocannon)
+  - [Overcharged Docking Clamps](#overcharged-docking-clamps)
+  - [Mining Laser](#mining-laser)
+  - [Shrapnel Cannon](#shrapnel-cannon)
+  - [Sunburst Plasma Cannon](#sunburst-plasma-cannon)
 
 ---
 
