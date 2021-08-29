@@ -1,4 +1,4 @@
-This is a guide to creating new ships, both player and enemy. If you're looking for something else about ships, [try looking at the ship page](Ships).  If you're looking for how to create something else, try looking in The Machinery section of the sidebar.
+__[< back to main ships page](Ships)__
 
 ***
 
@@ -48,18 +48,18 @@ As far as this programmer is aware, not needed for ships.
 
 __Movement Settings:__
 
->__Rotation__
->
->Torque Per Sec: How quickly the ship turns.  
->Rotation Curve: Affects how the ship turns. Can be edited, though all have been set to the nicely curved preset as of this writing.  
->Angular Drag  
->Rotation Maximum: The most a ship can turn in one movement.  
->Aim Deadzone  
->
->__Translation__
->
->Force Per Sec: How fast the ship can go.  
->Mass: How 'heavy' the ship is.  
+> __Rotation__
+> 
+> Torque Per Sec: How quickly the ship turns.  
+> Rotation Curve: Affects how the ship turns. Can be edited, though all have been set to the nicely curved preset as of this writing.  
+> Angular Drag  
+> Rotation Maximum: The most a ship can turn in one movement.  
+> Aim Deadzone  
+> 
+> __Translation__
+> 
+> Force Per Sec: How fast the ship can go.  
+> Mass: How 'heavy' the ship is.  
 
 __Rarity:__ Presently unused, can be ignored.  
 __Ship Class:__ Corvette (small), Destroyer (medium), Dreadnought (large). (Dreadnought currently reads 'Battleship' in Unity. Needs fixing!)  
@@ -184,3 +184,6 @@ You do not need to put anything into the inventory.  While the test ship does ha
 ##### Hull
 
 Add your HullGen here! It shows all the hull manager data here too,  it's pretty cool, but mainly this is just so the ship can actually find the hull stuff.
+
+---
+__[< back to main ships page](Ships)__

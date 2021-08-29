@@ -1,3 +1,35 @@
+__[< back to main ships page](Ships)__
+
+- [How do hulls work?](#how-do-hulls-work)
+- [What is not a hull?](#what-is-not-a-hull)
+- [Corvette Hulls](#corvette-hulls)
+  - [What is a ‘Corvette’?](#what-is-a-corvette)
+  - [Corvette Hull Statistics](#corvette-hull-statistics)
+    - [Dotterel Class Corvette](#dotterel-class-corvette)
+    - [Sandpiper Class Corvette](#sandpiper-class-corvette)
+    - [Pardalote Class Corvette](#pardalote-class-corvette)
+    - [Firetail Class Corvette](#firetail-class-corvette)
+    - [Alcedines Class Corvette](#alcedines-class-corvette)
+    - [Butcherbird Class Strike-Corvette](#butcherbird-class-strike-corvette)
+- [Destroyer Hulls](#destroyer-hulls)
+  - [What is a ‘Destroyer’?](#what-is-a-destroyer)
+  - [Destroyer Hull Statistics](#destroyer-hull-statistics)
+    - [Shikra Class Destroyer](#shikra-class-destroyer)
+    - [Nankeen Class Destroyer](#nankeen-class-destroyer)
+    - [O'sprey Class Destroyer](#osprey-class-destroyer)
+    - [Lammergeier Class Destroyer](#lammergeier-class-destroyer)
+    - [Wedgetail Class Destroyer](#wedgetail-class-destroyer)
+- [Dreadnought Hulls](#dreadnought-hulls)
+  - [What is a ‘Dreadnought’?](#what-is-a-dreadnought)
+  - [Dreadnought Hull Statistics](#dreadnought-hull-statistics)
+    - [Takahe Class Dreadnought](#takahe-class-dreadnought)
+    - [Cormorant Class Dreadnought](#cormorant-class-dreadnought)
+    - [Rheidae Class Dreadnought](#rheidae-class-dreadnought)
+    - [Struthio Class Dreadnought](#struthio-class-dreadnought)
+    - [Dromaius Class Super-Dreadnought](#dromaius-class-super-dreadnought)
+
+---
+
 # How do hulls work?
 Hulls are the foundation upon which a player ship is built. It controls the number of module slots and weapons the player has access to during their runs, as well as their ships base speed, turning speed, mass, health and shields.
 
@@ -17,8 +49,11 @@ In conventional ship combat a Corvette is a small and fast patrolling/scouting v
 This will be somewhat reflected in-game in that the Corvette hulls will be small, extremely agile ships with limited customizability and low amounts of firepower. These ships will be fast, allowing the player to get used to dodging enemy attacks with the helping hand that is inherent in having a faster ship.
 A player using a Corvette hull should not expect to be able to complete a run, and if they manage to do so it would be considered a self-restraining challenge. Worth considering is the idea of a 6th ‘super-corvette’, one that is much more powerful than the others, and can hold its own balance-wise against the larger hulls. This hull would be unlocked much later into the game for players who want to still complete a run whilst using a small and agile ship.
 6-12 module slots.
-## Corvette Hull Statistics* (To be updated based on balance/design changes)
-### Dotterel Class Corvette (Default starting ship)
+## Corvette Hull Statistics
+(To be updated based on balance/design changes)
+### Dotterel Class Corvette 
+(Default starting ship)
+
 One-line: Very basic and fast ship that will allow players to get a feel for the controls in their first few missions.
 * Module Slots: 8
 * Weapons: 1
@@ -85,7 +120,8 @@ In conventional ship combat a destroyer is a fast and maneuverable warship inten
 
 In-game, destroyer hulls should be able to match battleship-class hulls in one area if they specialize in it, but should generally function as a middle ground between the speed of a Corvette and the raw power of a Battleship.
 14-20 module slots
-## Destroyer Hull Statistics* (To be updated based on balance/design changes)
+## Destroyer Hull Statistics
+(To be updated based on balance/design changes)
 
 ### Shikra Class Destroyer
 One-line: A basic generalist destroyer, capable of a wide range of roles with the right upgrades.
@@ -137,16 +173,19 @@ One-line: This powerful destroyer is slow, but can match some battleships in a s
 * Base Health: 400
 * Base Shields: 400
 
-*statistic numbers provided here for things like speed are relative, and do not necessarily correspond to in-engine values.
+\*statistic numbers provided here for things like speed are relative, and do not necessarily correspond to in-engine values.
+
 # Dreadnought Hulls
 ## What is a ‘Dreadnought’?
 In conventional ship combat a Dreadnought was eventually considered so expensive, obvious and slow that they were made obsolete. These ships were true monsters of war that could out range, punch and tank any other ship in the sea. Unfortunately aircraft and long ranged missiles were a glaring vulnerability to this kind of ship and losing even one was a devastating cost to a nation.
 
 In-game, aircraft and LRBM’s don’t exist! So Dreadnoughts are the ultimate expression of power on the battlefield. A player wielding a Dreadnought should feel like they control the battlefield and that they are essentially playing a boss. This comes at the expense of speed and maneuverability. Players may find themselves resource starved when they spend all their time moving from fight to fight rather than mining asteroids.
 22-30 module slots
-## Dreadnought Hull Statistics* (To be updated based on balance/design changes)
+## Dreadnought Hull Statistics
+(To be updated based on balance/design changes)
+
 ### Takahe Class Dreadnought
-One-line: This is a relatively small battleship, fast for it’s class. Thankfully, it’s still a battleship and therefore enormous.
+One-line: This is a relatively small dreadnought, fast for it’s class. Thankfully, it’s still a dreadnought and therefore enormous.
 * Module Slots: 22
 * Weapons: 4
 * Speed: 200
@@ -194,3 +233,7 @@ One-line: This behemoth of a vessel is the largest ship that the station could p
 * Turning Speed: 50
 * Base Health: 1000
 * Base Shields: 0
+
+---
+
+__[< back to main ships page](Ships)__

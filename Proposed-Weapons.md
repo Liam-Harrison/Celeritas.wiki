@@ -1,4 +1,4 @@
-###### [< back to main weapons page](Weapons)
+__[< back to main weapons page](Weapons)__
 
 - [How do weapons work?](#how-do-weapons-work)  
 - [What is not a weapon?](#what-is-not-a-weapon)
@@ -89,4 +89,4 @@ Description:
 * Cons: 
 * Potential Implementation Issues: 
 
-###### [< back to main weapons page](Weapons)
+__[< back to main weapons page](Weapons)__

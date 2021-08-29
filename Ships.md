@@ -6,7 +6,6 @@ Extant ship-related pages:
 * [Enemy Behavior](Enemy-Behavior): a top-level design guide to enemy ships and their proposed AI behavior.
 * [Ship Creation Guide](Ship-Creation-Guide): how to implement new ships, both player and enemy.
 
-
 Needed ship-related pages:
 
 * Enemy AI implementation walkthrough

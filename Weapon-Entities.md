@@ -1,4 +1,4 @@
-###### [< back to main weapons page](Weapons)
+__[< back to main weapons page](Weapons)__
 
 # Entities: Weapons
 
@@ -164,4 +164,4 @@ NB. This guide assumes you have already created any projectile and effect entiti
 - [weapon_sunburst](weapon_sunburst)
 - [weapon_wave](weapon_wave)
 
-###### [< back to main weapons page](Weapons)
+__[< back to main weapons page](Weapons)__
