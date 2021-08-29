@@ -8,6 +8,8 @@ For this, an interviewee needs:
 -The feedback survey link (VERY MUCH SO preferred) or feedback sheet
 -Assessibility to the game via a link to download
 
+The download link is found in this google drive page: https://drive.google.com/drive/folders/1dR7oqT9XQ43sJMMIw1Ir3-sFQw2mIji9
+
 The feedback form is here: https://forms.gle/jviZEmsARnjbPWyN7 PLEASE CHECK LINK WORKS BEFORE SENDING OUT!
 
 The feedback sheet is available online on the google drive, DO NOT write on this sheet, copy and paste it to the person if using this: https://docs.google.com/document/d/1CekBvQjxQwcNOvBNu6G7vrO_qPQQCNpwcMBUpyTHZhQ/edit
