@@ -1,3 +1,7 @@
+Story tbc, add in details of story, then delete below as you do
+
+________________
+
 ## Overarching story:
 
 You work in a space repair station Celerity with your fellow crew mates. Space is bustling, as it should be, and you've been busier than ever. After finally getting the resources, you can finally organise the weekly payload drop with neighbouring ships. It's been a wonder why it's taken so long for them to reach out to you. Is it just due to the busy season, or could it have something to do with the increasing number of damaged ships wading around the outskirts of the galaxy?
