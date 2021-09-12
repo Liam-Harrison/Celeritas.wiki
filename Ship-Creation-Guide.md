@@ -185,5 +185,9 @@ You do not need to put anything into the inventory.  While the test ship does ha
 
 Add your HullGen here! It shows all the hull manager data here too,  it's pretty cool, but mainly this is just so the ship can actually find the hull stuff.
 
+#### Enemy Goop Shader
+
+Refer to __[Goop Shader Tutorial](Goop Shader Setup)__
+
 ---
 __[< back to main ships page](Ships)__
