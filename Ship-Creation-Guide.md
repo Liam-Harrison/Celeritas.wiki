@@ -187,7 +187,7 @@ Add your HullGen here! It shows all the hull manager data here too,  it's pretty
 
 #### Enemy Goop Shader
 
-Enemy ships will have procedurally generated goop on them. To set them up refer to __[Goop Shader Setup](Goop Shader Setup)__
+Enemy ships will have procedurally generated goop on them. To set them up refer to __[Goop Shader Setup](Goop-Shader-Setup)__
 
 ---
 __[< back to main ships page](Ships)__
