@@ -1,5 +1,3 @@
-# Goop Shader Setup
-
 ***
 
 _Here's a quick tutorial on how to set up the goop system on ships._
