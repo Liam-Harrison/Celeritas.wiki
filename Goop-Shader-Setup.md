@@ -1,5 +1,3 @@
-***
-
 _Here's a quick tutorial on how to set up the goop system on ships._
 
 **1. Add the goop_bubbles and goop_trail to the ship prefab's children (Can be found in Assets > Prefabs > Particles).**
