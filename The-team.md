@@ -1,6 +1,6 @@
 # Liam Moore:
 
-**Role:** Producer, Programer, Mechanics Designer.
+**Role:** Producer, Mechanics Designer.
 
 **Skills:** Programming experience within Unity. Have created a number of games over a range of different genres. Extensive non-professional writing experience having written novels in the past. Created and designed numerous mechanical systems for roleplaying, card games and computer games in the past.
 
@@ -21,7 +21,7 @@
 
 # Ebony March:
 
-**Role:** Creative director, narrative director
+**Role:** Narrative director
 
 **Skills:** Involvement in a moderate-scale university game project spanning 5 months overseas in Germany, in the role of game designer. Tasks included world design, narrative, character concepts, and level design. Previously, worked as an artist with pixel art in smaller university game projects. Skilled particularly in narrative design, and has experience in character design, sound design, and 3D modelling via university subjects. Created several games in GameMaker in high school, and have some Cisco Experience.
 
