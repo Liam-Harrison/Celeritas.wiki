@@ -1,22 +1,41 @@
-![Screenshot of the run start UI, with labels](images/walkthroughs/runstartui_diagram-for-user-wiki.png)
+![Screenshot of the run start ship select, with labels](images/walkthroughs/runstart-userguide-A.png)
 
 1. Hull  
     a. Ship class (size).  
-    b. Ship rank (type)  
-    c. Ship name - the number at the end indicates which run you're on.  
-    d. Ship icon  
-    e. Ship description  
-    f. Ship preview  
-    g. Ship stats    
+    b. Ship hull (type)  
+    c. Ship preview
+    d. Ship description  
+    e. Ship stats
    
-   - more about stats here once they're live
-
-2. Weapon  
-    Weapon should also be visible on the ship preview (1f). **Not currently implemented**  
-    a. Weapon Name  
-    b. Weapon icon  
-    c. Weapon description 
-
-3. Blueprints  
+   - Module slots
+   - Weapon slots
+   - Health
+   - Shield
+   - Weight
+   - Speed
+   - Turning speed
    
-   - update when implemented!
+   f. Module layout
+   
+   g. Next button (move to weapon select)
+   
+       Alternatively, you can click on the headings up the top.
+
+![Screenshot of the run start weapon select, with labels](images/walkthroughs/runstart-userguide-B.png)
+
+2. Weapons
+    a. Weapon slot
+   
+   - i. An empty weapon slot.  Must be filled before launch.
+   - ii. A filled weapon slot, with weapon icon and description. 
+   
+   b. Clickable headings; you can click on Hull if you change your mind on which ship you want to use.  
+   c. Line showing where the weapon will be placed.
+   
+   d. Weapon preview
+   
+   e. Weapon icons; drag them on to weapon slots to select them.
+   
+   f. Warning message - if you don't have all weapons filled out this will be desplayed and you'll be unable to launch.
+   
+   g. Launch button, click this to play.
