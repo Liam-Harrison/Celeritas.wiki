@@ -1,6 +1,6 @@
 # Liam Moore:
 
-**Role:** Game Designer, Producer, Mechanics Designer.
+**Role:** Game Designer, Producer, Mechanics Designer, Writer.
 
 **Skills:** Programming experience within Unity. Have created a number of games over a range of different genres. Extensive non-professional writing experience having written novels in the past. Created and designed numerous mechanical systems for roleplaying, card games and computer games in the past.
 
